@@ -11,7 +11,7 @@
     ["bank.bankName", "입금 은행명"],
     ["bank.accountNumber", "입금 계좌번호"],
     ["bank.holder", "예금주"],
-    ["kakao.openChatUrl", "오픈카톡 링크"]
+    ["kakao.openChatUrl", "카톡 채널 링크"]
   ];
 
   var state = { cfg: null, mode: "order", orderKind: "new", planId: null, months: 1, qty: 1, order: null, live: false };
@@ -150,7 +150,7 @@
     if (badge) {
       if (preorder) badge.textContent = "사전예약 접수 중 · 오픈 후 순차 개통";
       else if (d.nAvail > 0) badge.textContent = "지금 " + d.nAvail + "대 신청 가능 · 입금 확인 후 개통";
-      else badge.textContent = "지금 만석 · 오픈카톡으로 대기 접수";
+      else badge.textContent = "지금 만석 · 카톡 채널로 대기 접수";
     }
 
     var meta = qs("slotMeta");
@@ -164,7 +164,7 @@
     var note = qs("boardNote");
     if (note) {
       note.textContent = preorder
-        ? "지금은 사전예약 접수 기간입니다. 오픈이 확정되면 신청 순서대로 오픈카톡으로 안내드립니다."
+        ? "지금은 사전예약 접수 기간입니다. 오픈이 확정되면 신청 순서대로 카톡으로 안내드립니다."
         : "슬롯 현황은 운영자가 직접 갱신합니다. 신청서를 보내주시면 그 시점 기준으로 배정해 드립니다.";
     }
   }
@@ -316,7 +316,7 @@
 
     if (qs("trialFormInfo")) {
       qs("trialFormInfo").textContent = label + " · " + hours + " · " + (state.cfg.service.deviceLabel || "안드로이드 실기기 1대") +
-        " · " + trialPriceText() + ". 신청서를 보내면 주문번호가 나오고, 오픈카톡으로 희망 시간을 알려주시면 그 시간에 슬롯을 열어드립니다.";
+        " · " + trialPriceText() + ". 신청서를 보내면 주문번호가 나오고, 그 번호를 카톡 채널로 보내주시면 슬롯 여유를 확인해 접속 링크를 보내드립니다.";
     }
   }
 
@@ -349,7 +349,7 @@
     if (qs("year")) qs("year").textContent = String(new Date().getFullYear());
   }
 
-  /* ── 오픈카톡 링크 ───────────────────────────────────────────── */
+  /* ── 카카오톡 채널 링크 ──────────────────────────────────────── */
   function bindKakao() {
     var url = (state.cfg.kakao || {}).openChatUrl;
     var label = (state.cfg.kakao || {}).label;
@@ -368,7 +368,7 @@
         a.setAttribute("aria-disabled", "true");
         a.addEventListener("click", function (e) {
           e.preventDefault();
-          window.alert("오픈카톡 링크가 아직 설정되지 않았습니다.\nconfig.js 의 kakao.openChatUrl 을 채워 주세요.");
+          window.alert("카톡 채널 링크가 아직 설정되지 않았습니다.\nconfig.js 의 kakao.openChatUrl 을 채워 주세요.");
         });
       }
     });
@@ -392,8 +392,8 @@
     if (note) {
       note.classList.remove("err");
       note.textContent = state.mode === "trial"
-        ? "체험은 슬롯 여유가 있을 때 진행합니다. 신청 정보는 슬롯 배정과 연락 목적으로만 사용합니다."
-        : "신청 정보는 배정과 입금 확인 목적으로만 사용하며, 자동 결제는 없습니다.";
+        ? "체험은 슬롯 여유가 있을 때 진행하며, 자동 결제는 없습니다."
+        : "자동 결제는 없고, 만료 3일 전에 미리 안내드립니다.";
     }
     renderSummary();
   }
@@ -686,7 +686,7 @@
 
     if (o.mode === "trial") {
       qs("successTitle").textContent = (state.cfg.trial.label || "체험") + " 신청이 접수되었습니다";
-      qs("successSub").textContent = "주문번호를 복사해 카톡 채널로 보내주세요. 희망 시간대를 함께 알려주시면 그 시간에 슬롯을 열어드립니다.";
+      qs("successSub").textContent = "주문번호를 복사해 카톡 채널로 보내주세요. 희망하시는 시간이 있으면 함께 알려주세요. 슬롯 여유를 확인해 접속 링크를 보내드립니다.";
     } else {
       qs("successTitle").textContent = "신청서가 접수되었습니다";
       qs("successSub").textContent = preorder
@@ -725,11 +725,11 @@
 
     var steps = "";
     if (o.mode === "trial") {
-      steps = "1. 주문번호를 복사합니다.\n2. 오픈카톡으로 주문번호와 희망 시간대를 보냅니다.\n3. 시간에 맞춰 슬롯과 접속 링크를 보내드립니다.";
+      steps = "1. 주문번호를 복사합니다.\n2. 카톡 문의하기로 주문번호를 보냅니다.\n3. 슬롯 여유를 확인해 접속 링크를 보내드립니다.";
     } else if (preorder) {
-      steps = "1. 주문번호를 복사합니다.\n2. 오픈카톡으로 주문번호를 보냅니다.\n3. 오픈 확정 시 순서대로 입금·개통 안내를 드립니다.";
+      steps = "1. 주문번호를 복사합니다.\n2. 카톡 채널로 주문번호를 보냅니다.\n3. 오픈 확정 시 순서대로 입금·개통 안내를 드립니다.";
     } else {
-      steps = "1. 주문번호를 복사합니다.\n2. 아래 계좌로 " + o.amountText + "을 입금합니다. (입금자명 = 신청자 이름)\n3. 오픈카톡으로 주문번호를 보냅니다.\n4. 입금 확인 후 접속 정보를 보내드립니다.";
+      steps = "1. 주문번호를 복사합니다.\n2. 카톡·문자로 안내받으신 계좌로 " + o.amountText + "을 입금합니다. (입금자명 = 신청자 이름)\n3. 카톡 채널로 주문번호를 보냅니다.\n4. 입금 확인 후 접속 정보를 보내드립니다.";
     }
     qs("successSteps").textContent = steps;
 
@@ -794,7 +794,7 @@
     var provider = String(cfg.provider || "none").toLowerCase();
 
     if (provider === "none") {
-      setNotifyState("자동 알림은 꺼져 있습니다. 위의 주문정보를 복사해 오픈카톡으로 보내주세요.", "");
+      setNotifyState("자동 알림은 꺼져 있습니다. 위의 주문정보를 복사해 카톡 채널로 보내주세요.", "");
       return;
     }
 
@@ -847,11 +847,11 @@
           orderNo: o.orderNo
         }, { Accept: "application/json" });
       } else {
-        setNotifyState("알림 설정이 비어 있어 전송하지 못했습니다(설정 > notify). 위 주문정보를 복사해 오픈카톡으로 보내주세요.", "fail");
+        setNotifyState("알림 설정이 비어 있어 전송하지 못했습니다(설정 > notify). 위 주문정보를 복사해 카톡 채널로 보내주세요.", "fail");
         return;
       }
     } catch (err) {
-      setNotifyState("알림 전송에 실패했습니다. 위 주문정보를 복사해 오픈카톡으로 보내주세요.", "fail");
+      setNotifyState("알림 전송에 실패했습니다. 위 주문정보를 복사해 카톡 채널로 보내주세요.", "fail");
       return;
     }
 
@@ -862,7 +862,7 @@
         setNotifyState("운영자에게 알림을 보냈습니다. 카톡으로 한 번 더 보내주시면 더 빠릅니다.", "ok");
       }
     }).catch(function () {
-      setNotifyState("자동 알림 전송에 실패했습니다. 번거롭지만 위 주문정보를 복사해 오픈카톡으로 보내주세요.", "fail");
+      setNotifyState("자동 알림 전송에 실패했습니다. 번거롭지만 위 주문정보를 복사해 카톡 채널로 보내주세요.", "fail");
     });
   }
 
