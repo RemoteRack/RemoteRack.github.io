@@ -93,24 +93,7 @@
   /* ── 배포 전 점검 안내줄 ─────────────────────────────────────── */
   function renderDevBanner() {
     var banner = qs("devBanner");
-    if (!banner) return;
-    var missing = [];
-    REQUIRED.forEach(function (pair) {
-      if (!isSet(getPath(state.cfg, pair[0]))) missing.push(pair[1]);
-    });
-    var provider = String((state.cfg.notify || {}).provider || "none").toLowerCase();
-    var notifyOff = provider === "none";
-
-    if (!missing.length && !notifyOff) { banner.hidden = true; return; }
-    banner.hidden = false;
-    qs("devBannerMsg").textContent = missing.length
-      ? "아직 채우지 않은 항목: " + missing.join(", ") + " — config.js 에서 채우면 이 줄이 사라집니다."
-      : "사업자 정보와 계좌·카톡 링크는 모두 채워졌습니다.";
-    var nb = qs("devBannerNotify");
-    if (nb) {
-      nb.hidden = !notifyOff;
-      if (notifyOff) nb.textContent = '주문 알림이 꺼져 있습니다(notify.provider: "none"). 지금은 손님이 보내는 카톡으로만 주문을 받게 됩니다.';
-    }
+    if (banner) banner.hidden = true;
   }
 
   /* ── 슬롯 현황 ───────────────────────────────────────────────── */
@@ -703,12 +686,12 @@
 
     if (o.mode === "trial") {
       qs("successTitle").textContent = (state.cfg.trial.label || "체험") + " 신청이 접수되었습니다";
-      qs("successSub").textContent = "주문번호를 복사해 오픈카톡으로 보내주세요. 희망 시간대를 함께 알려주시면 그 시간에 슬롯을 열어드립니다.";
+      qs("successSub").textContent = "주문번호를 복사해 카톡 채널로 보내주세요. 희망 시간대를 함께 알려주시면 그 시간에 슬롯을 열어드립니다.";
     } else {
       qs("successTitle").textContent = "신청서가 접수되었습니다";
       qs("successSub").textContent = preorder
-        ? "지금은 사전예약 접수 기간입니다. 오픈이 확정되면 신청 순서대로 오픈카톡으로 안내드립니다."
-        : "아래 주문번호를 복사해 오픈카톡으로 보내주세요. 입금이 확인되면 접속 정보를 보내드립니다.";
+        ? "지금은 사전예약 접수 기간입니다. 오픈이 확정되면 신청 순서대로 카톡으로 안내드립니다."
+        : "아래 주문번호를 복사해 카톡 채널로 보내주시면 입금 계좌를 안내해 드립니다.";
     }
 
     qs("depAmount").textContent = o.amountText;
@@ -727,7 +710,7 @@
     }
     if (needsDeposit && !preorder && !bankReady) {
       warn.hidden = false;
-      warn.textContent = "입금 계좌는 오픈카톡으로 안내드립니다. (사이트 계좌 정보가 아직 설정되지 않았습니다)";
+      warn.textContent = "카톡 채널로 주문번호를 보내주시면 입금 계좌를 바로 안내해 드립니다.";
     } else if (needsDeposit && preorder) {
       warn.hidden = false;
       warn.textContent = "지금은 사전예약 기간이라 결제가 없습니다. 오픈 확정 후 입금 안내를 드립니다.";
