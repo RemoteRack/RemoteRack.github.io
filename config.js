@@ -40,13 +40,13 @@ window.REMOTERACK_CONFIG = {
         "formspree" 이메일 알림 → formId 입력
      ───────────────────────────────────────────────────────────── */
   notify: {
-    provider:         "none",
+    provider:         "web3forms",
     webhookUrl:       "",   // discord / gas 에서 사용
     telegramBotToken: "",   // telegram
     telegramChatId:   "",   // telegram
-    accessKey:        "",   // web3forms
+    accessKey:        "13b1092d-7678-48e5-841b-15aa3bef6417",   // web3forms
     formId:           "",   // formspree
-    email:            ""    // (선택) 알림에 함께 표시할 메모
+    email:            "jbr2319@gmail.com"    // (선택) 알림에 함께 표시할 메모
   },
 
   /* ─────────────────────────────────────────────────────────────
