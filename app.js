@@ -1,15 +1,15 @@
 /* ============================================================================
    리모트랙 — app.js
    config.js 의 값으로 화면을 그리고, 신청서를 접수합니다.
-   (수정할 일이 거의 없습니다. 계좌·카톡·알림은 config.js 에서 바꾸세요.)
+   (수정할 일이 거의 없습니다. 결제 계좌·카톡·알림은 config.js 에서 바꾸세요.)
    ============================================================================ */
 (function () {
   "use strict";
 
   /* ── 배포 전 반드시 채워야 하는 항목 (여기가 비면 화면 위에 안내줄이 뜹니다) */
   var REQUIRED = [
-    ["bank.bankName", "입금 은행명"],
-    ["bank.accountNumber", "입금 계좌번호"],
+    ["bank.bankName", "결제 계좌 은행명"],
+    ["bank.accountNumber", "결제 계좌번호"],
     ["bank.holder", "예금주"],
     ["kakao.openChatUrl", "카톡 채널 링크"]
   ];
@@ -148,8 +148,8 @@
     var preorder = !!(state.cfg.slots || {}).preorderMode;
     var badge = qs("heroBadge");
     if (badge) {
-      if (preorder) badge.textContent = "사전예약 접수 중 · 오픈 후 순차 개통";
-      else if (d.nAvail > 0) badge.textContent = "지금 " + d.nAvail + "대 신청 가능 · 입금 확인 후 개통";
+      if (preorder) badge.textContent = "사전예약 접수 중 · 오픈 후 순차 접속 안내";
+      else if (d.nAvail > 0) badge.textContent = "지금 " + d.nAvail + "대 신청 가능 · 결제 확인 후 바로 전달";
       else badge.textContent = "지금 만석 · 카톡 채널로 대기 접수";
     }
 
@@ -505,7 +505,7 @@
       if (qs("sumPlan")) qs("sumPlan").textContent = isSet(t.label) ? t.label : "체험";
       if (qs("sumMonths")) qs("sumMonths").textContent = isSet(t.hoursLabel) ? t.hoursLabel : "1시간";
       if (qs("sumAmount")) qs("sumAmount").textContent = fmt(amount);
-      if (qs("sumMonthly")) qs("sumMonthly").textContent = amount > 0 ? "1대 기준 · VAT 포함" : "무료 체험 · 입금 없음";
+      if (qs("sumMonthly")) qs("sumMonthly").textContent = amount > 0 ? "1대 기준 · VAT 포함" : "무료 체험 · 결제 없음";
     } else {
       var plan = planById(state.planId);
       var per = periodInfo(state.months);
@@ -627,7 +627,7 @@
       if (o.when) lines.push("희망 시간: " + o.when);
     } else {
       lines.push("요금제: " + o.planName + " / " + o.device + " / " + o.monthsLabel);
-      lines.push("입금 금액: " + o.amountText);
+      lines.push("결제 금액: " + o.amountText);
     }
     lines.push("이름: " + o.name);
     lines.push("연락처: " + o.contact);
@@ -707,7 +707,7 @@
       qs("successTitle").textContent = "신청서가 접수되었습니다";
       qs("successSub").textContent = preorder
         ? "지금은 사전예약 접수 기간입니다. 오픈이 확정되면 신청 순서대로 카톡으로 안내드립니다."
-        : "아래 주문번호를 복사해 카톡 채널로 보내주시면 입금 계좌를 안내해 드립니다.";
+        : "아래 주문번호를 복사해 카톡 채널로 보내주시면 결제 방법을 안내해 드립니다.";
     }
 
     qs("depAmount").textContent = o.amountText;
@@ -726,13 +726,13 @@
     }
     if (needsDeposit && !preorder && !bankReady) {
       warn.hidden = false;
-      warn.textContent = "카톡 채널로 주문번호를 보내주시면 입금 계좌를 바로 안내해 드립니다.";
+      warn.textContent = "카톡 채널로 주문번호를 보내주시면 결제 방법을 바로 안내해 드립니다.";
     } else if (needsDeposit && preorder) {
       warn.hidden = false;
-      warn.textContent = "지금은 사전예약 기간이라 결제가 없습니다. 오픈 확정 후 입금 안내를 드립니다.";
+      warn.textContent = "지금은 사전예약 기간이라 결제가 없습니다. 오픈 확정 후 결제 안내를 드립니다.";
     } else if (o.amount === 0) {
       warn.hidden = false;
-      warn.textContent = "무료 체험이라 입금은 필요 없습니다.";
+      warn.textContent = "무료 체험이라 결제는 필요 없습니다.";
     } else {
       warn.hidden = true;
       warn.textContent = "";
@@ -743,9 +743,9 @@
     if (o.mode === "trial") {
       steps = "1. 주문번호를 복사합니다.\n2. 카톡 문의하기로 주문번호를 보냅니다.\n3. 슬롯 여유를 확인해 접속 링크를 보내드립니다.";
     } else if (preorder) {
-      steps = "1. 주문번호를 복사합니다.\n2. 카톡 채널로 주문번호를 보냅니다.\n3. 오픈 확정 시 순서대로 입금·개통 안내를 드립니다.";
+      steps = "1. 주문번호를 복사합니다.\n2. 카톡 채널로 주문번호를 보냅니다.\n3. 오픈 확정 시 순서대로 결제·접속 안내를 드립니다.";
     } else {
-      steps = "1. 주문번호를 복사합니다.\n2. 카톡·문자로 안내받으신 계좌로 " + o.amountText + "을 입금합니다. (입금자명 = 신청자 이름)\n3. 카톡 채널로 주문번호를 보냅니다.\n4. 입금 확인 후 접속 정보를 보내드립니다.";
+      steps = "1. 주문번호를 복사합니다.\n2. 카톡·문자로 안내받으신 방법에 따라 " + o.amountText + "을 결제합니다.\n3. 카톡 채널로 주문번호를 보냅니다.\n4. 결제 확인 후 접속 정보를 전달해 드립니다.";
     }
     qs("successSteps").textContent = steps;
 
