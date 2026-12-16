@@ -92,12 +92,18 @@ window.REMOTERACK_CONFIG = {
   /* ─────────────────────────────────────────────────────────────
      7. 요금제  (1대 · 1개월 기준 · VAT 포함)
         ▸ 기기 사양은 모든 요금제 공통 "안드로이드 실기기 1대"로 표기합니다.
+        ▸ originalPrice 는 카드에 취소선으로 보이는 정가입니다.
+          실제 결제·견적 계산은 price(오픈 특가) 기준으로 이뤄집니다.
      ───────────────────────────────────────────────────────────── */
+  pricing: {
+    saleBadge: "오픈 특가"   // 요금 카드의 정가 옆에 붙는 배지 문구
+  },
   plans: [
     {
       id: "lite",
       name: "라이트",
       price: 10000,
+      originalPrice: 12000,
       desc: "가벼운 화면 확인 · 공용 IP (게임·계정 운영은 스탠다드 권장)",
       features: [
         "안드로이드 실기기 1대",
@@ -112,6 +118,7 @@ window.REMOTERACK_CONFIG = {
       id: "std",
       name: "스탠다드",
       price: 16000,
+      originalPrice: 19000,
       best: true,
       desc: "본인 계정 운영 · 고정 IP가 필요할 때",
       features: [
@@ -127,6 +134,7 @@ window.REMOTERACK_CONFIG = {
       id: "prem",
       name: "프리미엄",
       price: 20000,
+      originalPrice: 24000,
       desc: "고사양 3D 앱 · 기업 테스트용",
       features: [
         "안드로이드 실기기 1대",

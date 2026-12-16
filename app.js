@@ -220,6 +220,11 @@
     }).join(" · ") + " (VAT 포함)";
   }
 
+  function saleBadgeText() {
+    var p = state.cfg.pricing || {};
+    return isSet(p.saleBadge) ? p.saleBadge : "오픈 특가";
+  }
+
   function renderPricing() {
     var grid = qs("plansGrid");
     if (!grid) return;
@@ -233,8 +238,19 @@
       card.appendChild(el("p", "desc", plan.desc || ""));
 
       var price = el("div", "price");
-      price.appendChild(el("b", "", fmt(plan.price)));
-      price.appendChild(el("span", "", "원 / 1대 · 1개월"));
+      var nowPrice = Number(plan.price) || 0;
+      var wasPrice = Number(plan.originalPrice) || 0;
+      if (wasPrice > nowPrice) {
+        var head = el("div", "price-head");
+        head.appendChild(el("span", "price-badge", saleBadgeText()));
+        head.appendChild(el("s", "price-old", fmt(wasPrice) + "원"));
+        head.appendChild(el("span", "price-off", Math.round((1 - nowPrice / wasPrice) * 100) + "% 할인"));
+        price.appendChild(head);
+      }
+      var nowRow = el("div", "price-now");
+      nowRow.appendChild(el("b", "", fmt(plan.price)));
+      nowRow.appendChild(el("span", "", "원 / 1대 · 1개월"));
+      price.appendChild(nowRow);
       card.appendChild(price);
       card.appendChild(el("p", "price-note", planCardPriceNote(plan)));
 
