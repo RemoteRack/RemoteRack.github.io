@@ -144,9 +144,9 @@ window.REMOTERACK_CONFIG = {
      ───────────────────────────────────────────────────────────── */
   periods: [
     { months: 1,  discount: 0,    label: "1개월" },
-    { months: 3,  discount: 0.1,  label: "3개월 (연말·새해 특가 10%)" },
-    { months: 6,  discount: 0.15, label: "6개월 (연말·새해 특가 15%)" },
-    { months: 12, discount: 0.2,  label: "1년 (연말·새해 특가 20%)" }
+    { months: 3,  discount: 0.1,  label: "3개월 (연말 특가 10%)" },
+    { months: 6,  discount: 0.15, label: "6개월 (연말 특가 15%)" },
+    { months: 12, discount: 0.2,  label: "1년 (연말 특가 20%)" }
   ],
 
   /* ─────────────────────────────────────────────────────────────
