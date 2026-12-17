@@ -547,3 +547,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;background:var(--bg)
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
 }
+
+/* Keep both header actions usable on compact phones. */
+.nav-cta .console-entry{white-space:nowrap}
+@media(max-width:480px){.nav-in{gap:8px}.nav-cta{gap:5px}.nav-cta .btn-sm{padding:7px 8px;font-size:12px;white-space:nowrap}}
