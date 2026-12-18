@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>내 기기 접속 | RemoteRack</title>
+<style>
+:root{color-scheme:dark;background:#0c121a;color:#f4f7fa;font:16px/1.65 system-ui,sans-serif}
+body{margin:0;padding:clamp(20px,5vw,56px)}
+main{max-width:680px;margin:0 auto}header{margin:32px 0}h1{font-size:clamp(30px,5vw,44px);line-height:1.2;margin:12px 0}h2{font-size:20px;margin:0}
+p{color:#c4cfda;margin:8px 0 18px}a{color:#8cf1d0;text-underline-offset:4px}
+a:focus-visible{outline:3px solid #ecfbf6;outline-offset:4px}
+.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
+section{background:#151e29;border:1px solid #3c5062;border-radius:16px;padding:22px}
+.button{display:inline-block;border:1px solid #8cf1d0;border-radius:10px;padding:10px 16px;font-weight:700;text-decoration:none}
+.primary{background:#8cf1d0;color:#071b17}
+.notice{font-size:.9rem;margin-top:20px}
+</style>
+</head>
+<body>
+<main>
+<a href="./">← 리모트랙 홈</a>
+<header><h1>내 기기 접속</h1><p>기기 콘솔에 로그인하거나 새 계정을 신청하세요.</p></header>
+<div class="options">
+<section aria-labelledby="existing">
+<h2 id="existing">이미 콘솔 계정이 있어요</h2>
+<p>지금 사용 중인 계정으로 내 기기에 접속하세요.</p>
+<a class="button primary" href="https://remoterack-market-staging.onrender.com/">기기 콘솔 로그인</a>
+</section>
+<section aria-labelledby="new">
+<h2 id="new">처음 이용해요</h2>
+<p>새 계정은 가입 신청 후 운영자 승인을 받아요.</p>
+<a class="button" href="https://52.64.190.95/">회원가입</a>
+</section>
+</div>
+<p class="notice">새로 만든 계정은 아직 기존 기기 콘솔에 바로 로그인할 수 없어요.</p>
+</main>
+</body>
+</html>
