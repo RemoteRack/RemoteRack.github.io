@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; connect-src https://challenges.cloudflare.com https://remoterack-intake.onrender.com; base-uri 'none'; form-action 'none'">
+<title>리모트랙 보안 확인 테스트</title>
+<main>
+<h1>리모트랙 보안 확인 테스트</h1>
+<p>보안 위젯만 확인합니다. 신청, 로그인, 결제는 하지 않습니다.</p>
+<p><label>Cloudflare 공개 사이트 키 <input id="sitekey" autocomplete="off" maxlength="128"></label></p>
+<p><label>테스트 접근 키 <input id="access" type="password" autocomplete="off" maxlength="64" spellcheck="false"></label></p>
+<button id="configure" disabled>테스트 준비</button>
+<button id="start" disabled>보안 확인 시작</button>
+<div id="widget"></div>
+<p id="status" role="status" aria-live="polite">아직 테스트가 설정되지 않았습니다.</p>
+</main>
+<script type="module" src="./bootstrap.mjs"></script>
+</html>
