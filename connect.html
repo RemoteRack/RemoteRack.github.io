@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>리모트랙 · 내 기기 접속</title>
+<style>body{background:#101827;color:#edf5fc;font:16px system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0}main{max-width:420px;padding:32px;text-align:center}a,button{color:#43dfb6}button{background:transparent;border:1px solid #43dfb6;padding:12px 20px;border-radius:8px;font:inherit;cursor:pointer}h1{font-size:24px}</style></head>
+<body><main><h1>내 기기 접속</h1><p id="status" role="status">현재 접속 주소를 확인하고 있습니다.</p><button id="retry" hidden>다시 연결</button><p><a href="/">홈페이지로 돌아가기</a></p></main>
+<script>
+const status = document.getElementById('status');
+const retry = document.getElementById('retry');
+async function connect() {
+  retry.hidden = true;
+  status.textContent = '현재 접속 주소를 확인하고 있습니다.';
+  const address = 'https://raw.githubusercontent.com/RemoteRack/RemoteRack.github.io/main/console-address.json';
+  try {
+    const result = await fetch(address + '?t=' + Date.now(), {cache:'no-store', credentials:'omit'});
+    if (!result.ok) throw new Error('주소 조회 실패');
+    const data = await result.json();
+    const url = new URL(data.url);
+    if (url.protocol !== 'https:' || !/^[a-z0-9-]+\.trycloudflare\.com$/.test(url.hostname) || url.username || url.password || url.port || url.pathname !== '/' || url.search || url.hash) throw new Error('잘못된 주소');
+    location.replace(url.href);
+  } catch {
+    status.textContent = '접속 주소를 확인할 수 없습니다. 잠시 후 다시 연결해 주세요.';
+    retry.hidden = false;
+  }
+}
+retry.addEventListener('click',connect);
+connect();
+</script></body></html>
