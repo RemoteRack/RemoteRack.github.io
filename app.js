@@ -62,6 +62,18 @@
     cfg.notify = cfg.notify || { provider: "none" };
     cfg.bank = cfg.bank || {};
     cfg.kakao = cfg.kakao || {};
+    // Presentation-only normalization of legacy configuration text. Do not alter credentials or business data.
+    function normalizedCopy(value) {
+      if (typeof value !== "string") return value;
+      var map = {"접속 장애나 기기 불량이 확인되면 원인을 확인한 뒤 다른 정상 슬롯으로 즉시 교체해 드립니다. 남은 이용 기간은 그대로 이어집니다.":"접속 장애나 기기 불량이 확인되면 원인을 확인하고, 필요한 경우 준비된 정상 기기로 교체합니다. 남은 이용 기간은 유지됩니다.","리모트랙 자체 앱":"리모트랙 웹 원격제어","24시간 장애 대응":"24시간 문의 접수 · 운영시간 내 대응","100대 전량은 월 100만 원부터 (VAT 별도 · 세금계산서 발행)":"대량 이용은 기기 준비 상황에 따라 별도 견적 안내","만료 3일 전":"만료 1일 전"};
+      return Object.keys(map).sort(function(x,y){return y.length-x.length;}).reduce(function(v,key){return v.split(key).join(map[key]);},value);
+    }
+    cfg.plans.forEach(function(plan) {
+      if (Array.isArray(plan.features)) plan.features=plan.features.map(normalizedCopy);
+    });
+    ["faultPolicy","bulkNote2","totalTimeNote"].forEach(function(key){if (typeof cfg.service[key]==="string") cfg.service[key]=normalizedCopy(cfg.service[key]);});
+    if (cfg.service.termsDate === "2026년 1월 1일") cfg.service.termsDate="2026년 12월 21일";
+    if (cfg.service.totalTimeLabel === "신청부터 접속 안내까지 보통 10~30분 내 완료") cfg.service.totalTimeLabel="신청 확인 후 결제·기기 배정 안내";
     if (!cfg.plans.length) { showConfigError("plans(요금제) 설정이 비어 있습니다."); return; }
 
     var best = cfg.plans.filter(function (p) { return p.best; })[0] || cfg.plans[0];
@@ -96,7 +108,7 @@
     if (banner) banner.hidden = true;
   }
 
-  /* ── 슬롯 현황 ───────────────────────────────────────────────── */
+  /* ── 기기 현황 ───────────────────────────────────────────────── */
   function slotData() {
     var s = state.cfg.slots || {};
     var total = Math.max(1, parseInt(s.total, 10) || 100);
@@ -120,8 +132,12 @@
     var grid = qs("slotGrid");
     if (!grid) return;
     grid.textContent = "";
+    var inventoryVerified = !!state.live || isSet((state.cfg.slots || {}).updatedText);
+    grid.hidden = !inventoryVerified;
+    var legend = grid.parentElement.querySelector(".legend");
+    if (legend) legend.hidden = !inventoryVerified;
 
-    for (var i = 1; i <= d.total; i++) {
+    for (var i = 1; inventoryVerified && i <= d.total; i++) {
       var cls = "slot";
       var label, text;
       if (d.maint[i]) { cls += " maint"; text = "점검"; label = "슬롯 " + i + " · 점검 중"; }
@@ -134,23 +150,22 @@
       grid.appendChild(tile);
     }
 
-    qs("nAvail").textContent = d.nAvail;
-    qs("nUsed").textContent = d.nUsed;
-    qs("nTotal").textContent = d.total;
-    qs("nMaint").textContent = d.nMaint;
+    qs("nAvail").textContent = inventoryVerified ? d.nAvail : "–";
+    qs("nUsed").textContent = inventoryVerified ? d.nUsed : "–";
+    qs("nTotal").textContent = inventoryVerified ? d.total : "–";
+    qs("nMaint").textContent = inventoryVerified ? d.nMaint : "–";
     qs("statMaint").hidden = d.nMaint === 0;
     qs("legendMaint").hidden = d.nMaint === 0;
 
-    if (qs("secTotal")) qs("secTotal").textContent = d.total + "대";
-    if (qs("secAvail")) qs("secAvail").textContent = d.nAvail + "대";
-    if (qs("secUsed")) qs("secUsed").textContent = d.nUsed + "대";
+    if (qs("secTotal")) qs("secTotal").textContent = inventoryVerified ? d.total + "대" : "확인 중";
+    if (qs("secAvail")) qs("secAvail").textContent = inventoryVerified ? d.nAvail + "대" : "확인 중";
+    if (qs("secUsed")) qs("secUsed").textContent = inventoryVerified ? d.nUsed + "대" : "확인 중";
 
     var preorder = !!(state.cfg.slots || {}).preorderMode;
     var badge = qs("heroBadge");
     if (badge) {
       if (preorder) badge.textContent = "사전예약 접수 중 · 오픈 후 순차 접속 안내";
-      else if (d.nAvail > 0) badge.textContent = "지금 " + d.nAvail + "대 신청 가능 · 결제 확인 후 바로 전달";
-      else badge.textContent = "지금 만석 · 카톡 채널로 대기 접수";
+      else badge.textContent = "이용 신청 접수 · 배정 가능 여부 확인 후 안내";
     }
 
     var meta = qs("slotMeta");
@@ -158,14 +173,14 @@
       var upt = (state.cfg.slots || {}).updatedText;
       if (state.live) meta.textContent = "AUTO REFRESH · 방금 갱신";
       else if (isSet(upt)) meta.textContent = "수동 갱신 · " + upt;
-      else meta.textContent = "SLOTS " + d.total + " · 수동 갱신";
+      else meta.textContent = "현재 재고 확인 중";
     }
 
     var note = qs("boardNote");
     if (note) {
       note.textContent = preorder
         ? "지금은 사전예약 접수 기간입니다. 오픈이 확정되면 신청 순서대로 카톡으로 안내드립니다."
-        : "슬롯 현황은 운영자가 직접 갱신합니다. 신청서를 보내주시면 그 시점 기준으로 배정해 드립니다.";
+        : "실제 배정 가능 여부는 신청 후 확인해 드립니다.";
     }
   }
 
@@ -282,7 +297,7 @@
     var foot = [];
     if (isSet(s.bulkNote)) foot.push(s.bulkNote);
     if (isSet(s.bulkNote2)) foot.push(s.bulkNote2);
-    foot.push("자동 결제 없음 · 만료 3일 전 안내");
+    foot.push("자동 결제 없음 · 만료 1일 전 안내");
     qs("priceFoot").textContent = foot.join(" · ");
   }
 
@@ -409,7 +424,7 @@
       note.classList.remove("err");
       note.textContent = state.mode === "trial"
         ? "체험은 슬롯 여유가 있을 때 진행하며, 자동 결제는 없습니다."
-        : "자동 결제는 없고, 만료 3일 전에 미리 안내드립니다.";
+        : "자동 결제는 없고, 만료 1일 전에 미리 안내드립니다.";
     }
     renderSummary();
   }
@@ -707,7 +722,7 @@
       qs("successTitle").textContent = "신청서가 접수되었습니다";
       qs("successSub").textContent = preorder
         ? "지금은 사전예약 접수 기간입니다. 오픈이 확정되면 신청 순서대로 카톡으로 안내드립니다."
-        : "아래 주문번호를 복사해 카톡 채널로 보내주시면 결제 방법을 안내해 드립니다.";
+        : "신청 확인 후 결제 안내를 드립니다. 문의가 필요한 경우 아래 주문번호를 알려주세요.";
     }
 
     qs("depAmount").textContent = o.amountText;
@@ -726,7 +741,7 @@
     }
     if (needsDeposit && !preorder && !bankReady) {
       warn.hidden = false;
-      warn.textContent = "카톡 채널로 주문번호를 보내주시면 결제 방법을 바로 안내해 드립니다.";
+      warn.textContent = "결제 안내를 기다려 주세요. 문의 시 주문번호를 알려주세요.";
     } else if (needsDeposit && preorder) {
       warn.hidden = false;
       warn.textContent = "지금은 사전예약 기간이라 결제가 없습니다. 오픈 확정 후 결제 안내를 드립니다.";
@@ -745,7 +760,7 @@
     } else if (preorder) {
       steps = "1. 주문번호를 복사합니다.\n2. 카톡 채널로 주문번호를 보냅니다.\n3. 오픈 확정 시 순서대로 결제·접속 안내를 드립니다.";
     } else {
-      steps = "1. 주문번호를 복사합니다.\n2. 카톡·문자로 안내받으신 방법에 따라 " + o.amountText + "을 결제합니다.\n3. 카톡 채널로 주문번호를 보냅니다.\n4. 결제 확인 후 접속 정보를 전달해 드립니다.";
+      steps = "1. 주문번호를 복사합니다.\n2. 카톡·문자로 안내받으신 방법에 따라 " + o.amountText + "을 결제합니다.\n3. 결제 확인 및 기기 배정 후 접속 안내를 받습니다.\n4. 내 기기 접속에서 본인 계정으로 로그인합니다.";
     }
     qs("successSteps").textContent = steps;
 
@@ -873,9 +888,9 @@
 
     p.then(function () {
       if (provider === "gas") {
-        setNotifyState("운영자에게 알림을 보냈습니다. (구글시트·메일 기록) 카톡으로 한 번 더 보내주시면 더 빠릅니다.", "ok");
+        setNotifyState(o.mode === "trial" ? "운영자에게 체험 신청 알림을 보냈습니다. 카톡으로 주문번호를 알려주세요." : "운영자에게 신청 알림을 보냈습니다. 결제 안내를 기다려 주세요.", "ok");
       } else {
-        setNotifyState("운영자에게 알림을 보냈습니다. 카톡으로 한 번 더 보내주시면 더 빠릅니다.", "ok");
+        setNotifyState(o.mode === "trial" ? "운영자에게 체험 신청 알림을 보냈습니다. 카톡으로 주문번호를 알려주세요." : "운영자에게 신청 알림을 보냈습니다. 결제 안내를 기다려 주세요.", "ok");
       }
     }).catch(function () {
       setNotifyState("자동 알림 전송에 실패했습니다. 번거롭지만 위 주문정보를 복사해 카톡 채널로 보내주세요.", "fail");
