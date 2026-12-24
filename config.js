@@ -58,7 +58,7 @@ window.REMOTERACK_CONFIG = {
   pricing: {
     version: "2026-12-24",
     saleBadge: "오픈 특가",
-    recurringReady: false,
+    recurringReady: true,
     maxQuantity: 10
   },
   // 모든 요금제에 똑같이 들어 있는 것
