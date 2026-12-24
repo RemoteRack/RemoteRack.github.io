@@ -279,13 +279,6 @@
 ]
 ],
 [
-"10,000~16,000원",
-[
-"₩10,000–16,000",
-"10,000–16,000 韩元"
-]
-],
-[
 "(오픈 특가)",
 [
 "(launch offer)",
@@ -356,13 +349,6 @@
 ]
 ],
 [
-"(스탠다드 16,000원)",
-[
-"(Standard: ₩16,000)",
-"（标准版：16,000 韩元）"
-]
-],
-[
 "지연 속도(핑)",
 [
 "Latency (ping)",
@@ -430,20 +416,6 @@
 [
 "Prices include VAT, power, maintenance and the Moclou remote console at no extra cost. All plans cover one real Android device,",
 "价格已含增值税、供电、管理和 Moclou 远程控制台，无额外费用。所有套餐均按一台安卓真机计算，"
-]
-],
-[
-"오픈 특가로 정가에서 16~17% 할인",
-[
-"with a launch discount of 16–17% off list price",
-"上线优惠较原价低 16%–17%"
-]
-],
-[
-"된 가격입니다. 여기에 장기 결제 시 최대 20% 할인이 추가로 적용됩니다.",
-[
-". Longer prepaid rentals get up to 20% off on top of that.",
-"。长期预付还可享最高 20% 的额外折扣。"
 ]
 ],
 [
@@ -1252,27 +1224,6 @@
 ]
 ],
 [
-"3개월 (연말 특가 10%)",
-[
-"3 months (10% year-end discount)",
-"3 个月（年终特惠，减 10%）"
-]
-],
-[
-"6개월 (연말 특가 15%)",
-[
-"6 months (15% year-end discount)",
-"6 个月（年终特惠，减 15%）"
-]
-],
-[
-"1년 (연말 특가 20%)",
-[
-"1 year (20% year-end discount)",
-"1 年（年终特惠，减 20%）"
-]
-],
-[
 "1시간 체험",
 [
 "1-hour trial",
@@ -1291,13 +1242,6 @@
 [
 "If a connection issue or device defect is confirmed, we check the cause and move you to a working slot immediately. Your remaining rental time carries over.",
 "如确认连接故障或设备异常，我们会核查原因后立即更换至可正常使用的设备名额，剩余租期不变。"
-]
-],
-[
-"100대 전량은 월 100만 원부터 (VAT 별도 · 세금계산서 발행)",
-[
-"All 100 devices from KRW 1,000,000 per month (excluding VAT; tax invoice available)",
-"整租 100 台每月 100 万韩元起（不含增值税，可开具税务发票）"
 ]
 ],
 [
@@ -1347,20 +1291,6 @@
 [
 "We are currently taking pre-orders. Once launch is confirmed, we’ll contact applicants on KakaoTalk in order.",
 "目前处于预订阶段。开放时间确定后，我们将按申请顺序通过 KakaoTalk 通知。"
-]
-],
-[
-"VAT 포함 · 자동 결제 없음",
-[
-"VAT included · No automatic billing",
-"含增值税 · 不自动扣费"
-]
-],
-[
-"가장 많이 선택",
-[
-"Most popular",
-"最受欢迎"
 ]
 ],
 [
@@ -1932,12 +1862,10 @@
   catalog.set("회원가입",["회원가입", "注册", "Sign up", "会員登録", "Đăng ký", "Daftar", "สมัครสมาชิก"]);
   catalog.set("1시간 무료체험",["1시간 무료체험", "1 小时免费体验", "1-hour free trial", "1時間無料お試し", "Dùng thử miễn phí 1 giờ", "Uji coba gratis 1 jam", "ทดลองใช้ฟรี 1 ชั่วโมง"]);
   catalog.set("결제하고 이용",["결제하고 이용", "付款并使用", "Pay and use", "支払いと利用", "Thanh toán và sử dụng", "Bayar dan gunakan", "ชำระเงินและใช้งาน"]);
-  extra.set("가입하면 1시간 무료체험 · 자동 결제 없음",["1-hour free trial when you sign up · No automatic payments", "注册即可免费体验 1 小时 · 无自动扣款"]);
   extra.set("아이디를 정하고 휴대폰 번호만 인증하면 됩니다.",["Choose an ID and verify your mobile number.", "设置账号并验证手机号码即可。"]);
   extra.set("로그인하고 버튼을 누르면 바로 시작합니다.",["Log in and press the button to start at once.", "登录后点击按钮即可开始。"]);
   extra.set("카드·간편결제를 마치면 기기를 준비해 드립니다.",["Pay by card or easy pay and we prepare your phone.", "使用银行卡或快捷支付后，我们会为您准备设备。"]);
   extra.set("1대부터, 직접 시작",["Start on your own, from one phone", "一台起，自助开始"]);
-  extra.set("상담 없이 한 대부터 시작합니다. 가입하고 요금제를 골라 결제하면 됩니다. 여러 대가 필요하시면 카톡으로 견적을 드립니다.",["Start with one phone, no consultation needed. Sign up, choose a plan and pay. For several phones, ask us for a quote on KakaoTalk.", "无需咨询，一台起租。注册、选择套餐并付款即可。如需多台，请通过 KakaoTalk 询价。"]);
   extra.set("별도 프로그램 설치 없이 PC나 스마트폰 브라우저에서 로그인해 내 기기를 이용합니다.",["Log in from a PC or phone browser and use your phone. No extra program to install.", "无需安装程序，在电脑或手机浏览器登录即可使用您的设备。"]);
   extra.set("정식 결제 전에 같은 접속 방식으로 짧게 써보실 수 있습니다. 가입하고 로그인한 뒤 버튼을 누르면 바로 시작합니다.",["Try the same connection briefly before you pay. Sign up, log in and press the button to start.", "付款前可以用相同方式短暂体验。注册并登录后点击按钮即可开始。"]);
   extra.set("가입 후 바로 시작",["Starts right after signup", "注册后立即开始"]);
@@ -1946,21 +1874,109 @@
   extra.set("아이디와 비밀번호를 정하고 휴대폰 번호를 인증합니다.",["Choose an ID and password and verify your mobile number.", "设置账号和密码并验证手机号码。"]);
   extra.set("로그인한 뒤 ‘1시간 무료체험하기’를 누르면 빈 기기로 바로 시작합니다.",["Log in and press the 1-hour free trial button to start on a free phone.", "登录后点击“1 小时免费体验”，即可使用空闲设备开始。"]);
   extra.set("요금제 선택과 결제",["Choose a plan and pay", "选择套餐并付款"]);
-  extra.set("마음에 들면 콘솔의 ‘주문하기’에서 요금제와 기간을 고르고 카드·간편결제로 결제합니다.",["If you like it, choose a plan and period under Order in the console and pay by card or easy pay.", "满意的话，在控制台的“下单”中选择套餐和期限，并用银行卡或快捷支付付款。"]);
   extra.set("내 기기 이용",["Use your phone", "使用我的设备"]);
   extra.set("결제가 확인되면 기기를 준비합니다. 준비가 끝난 때부터 이용 시간이 갑니다.",["We prepare your phone once payment is confirmed. Your time starts when it is ready.", "确认付款后我们会准备设备，准备完成后开始计时。"]);
   extra.set("이미 이용 중이신가요? 기간 연장도 로그인한 뒤 콘솔에서 하실 수 있습니다.",["Already a customer? Log in to extend your rental in the console.", "已经在使用？登录控制台即可续期。"]);
-  extra.set("가입하고 로그인한 뒤 콘솔의 ‘주문하기’에서 요금제와 기간을 고르고 카드·간편결제로 결제합니다. 결제가 확인되면 기기를 준비하고, 준비가 끝난 때부터 이용 시간이 갑니다. 사업자 고객의 세금계산서 발행 등은 별도로 안내드립니다.",["Sign up, log in, choose a plan and period under Order in the console, and pay by card or easy pay. We prepare your phone once payment is confirmed, and your time starts when it is ready. Tax invoices for business customers are handled separately.", "注册并登录后，在控制台的“下单”中选择套餐和期限，并用银行卡或快捷支付付款。确认付款后准备设备，准备完成后开始计时。企业客户的税务发票另行说明。"]);
   extra.set("체험은 어떻게 시작하나요?",["How do I start a trial?", "如何开始体验？"]);
-  extra.set("가입하고 로그인하면 ‘1시간 무료체험하기’ 버튼이 보입니다. 누르면 빈 기기로 바로 시작하고, 그때부터 1시간이 갑니다. 처음 한 번만 쓸 수 있으며, 빈 기기가 없으면 잠시 뒤 다시 시도해 주세요. 끝나면 기기에 저장한 내용은 지워집니다.",["Sign up and log in to see the 1-hour free trial button. Press it to start on a free phone; the hour begins then. It can be used once. If no phone is free, please try again later. Anything saved on the phone is erased afterwards.", "注册并登录后会看到“1 小时免费体验”按钮。点击后立即使用空闲设备，并开始计时 1 小时。仅限首次使用；如无空闲设备，请稍后再试。结束后设备中的内容会被清除。"]);
   extra.set("여러 대가 필요하면요?",["What if I need several phones?", "需要多台怎么办？"]);
-  extra.set("카톡 채널로 대수와 사용 목적을 알려주시면 묶음 견적과 배정 순서를 안내드립니다.",["Tell us the number of phones and purpose on KakaoTalk for a bundle quote.", "请通过 KakaoTalk 告知台数和用途，我们会提供批量报价和分配顺序。"]);
-  extra.set("네. 만료 전에 콘솔의 ‘주문하기’에서 쓰던 기기의 연장을 골라 결제해 주세요. 연장이 확인되면 기존 기기의 이용기간이 이어집니다. 연장하지 않으면 만료 후 기기가 반납·초기화되므로 필요한 자료는 미리 백업해 주세요. 자동 결제는 없습니다.",["Yes. Before it ends, choose the extension for your phone under Order in the console and pay. Your period on the same phone continues. Without an extension the phone is returned and erased, so back up what you need. There are no automatic payments.", "可以。到期前在控制台的“下单”中选择原设备续期并付款，确认后使用期限将延续。若不续期，到期后设备会被收回并重置，请提前备份。不会自动扣款。"]);
-  extra.set("여러 대가 필요하시면 카톡 채널로 문의해 주세요 — 묶음 견적을 드립니다.",["For several phones, ask us on KakaoTalk for a bundle quote.", "如需多台，请通过 KakaoTalk 咨询批量报价。"]);
   extra.set("입니다. 내 폰의 배터리·발열 걱정 없이 모바일 게임을 24시간 돌려두고, 앱 테스트와 SNS·커머스 계정 운영에도 그대로 씁니다. 가입하고 바로 써 본 뒤, 한 달 단위로 이용하세요.",[". Keep mobile games running 24 hours without wearing out your own phone, and use it for app testing and social or commerce accounts. Sign up, try it at once, then rent by the month.", "。无需担心自己手机的电池和发热，让手机游戏 24 小时运行，也可用于应用测试和社交、电商账号运营。注册后即可体验，按月使用。"]);
+  // Prices and ways to pay (2026-12-24), in every language. "#" stands for a number, kept in the same order.
+  const priceText = new Map([
+    ["PRICING · 🎉 오픈 특가",["PRICING · 🎉 오픈 특가", "价格 · 🎉 开业特价", "PRICING · 🎉 OPENING PRICE", "料金 · 🎉 オープン特価", "BẢNG GIÁ · 🎉 Giá khai trương", "HARGA · 🎉 Harga pembukaan", "ราคา · 🎉 ราคาเปิดตัว"]],
+    ["가벼운 화면 확인 · 공용 IP (게임·계정 운영은 스탠다드 권장)",["가벼운 화면 확인 · 공용 IP (게임·계정 운영은 스탠다드 권장)", "轻量使用 · 共享 IP（游戏和账号运营建议选择标准版）", "Light use · shared IP (Standard recommended for games and accounts)", "軽い利用 · 共有IP（ゲーム・アカウント運用はスタンダード推奨）", "Dùng nhẹ · IP dùng chung (chơi game, quản lý tài khoản nên chọn Standard)", "Pemakaian ringan · IP bersama (untuk game dan akun disarankan Standard)", "ใช้งานเบา ๆ · IP ร่วม (เล่นเกมหรือดูแลบัญชีแนะนำ Standard)"]],
+    ["전용 IP 미포함 (동일 IP 제재 위험 앱 비추천)",["전용 IP 미포함 (동일 IP 제재 위험 앱 비추천)", "不含专用 IP（不建议用于限制相同 IP 的应用）", "No dedicated IP (not for apps that restrict shared IPs)", "専用IPなし（同一IPを制限するアプリには非推奨）", "Không có IP riêng (không nên dùng cho ứng dụng hạn chế trùng IP)", "Tanpa IP khusus (tidak disarankan untuk aplikasi yang membatasi IP sama)", "ไม่มี IP เฉพาะ (ไม่แนะนำกับแอปที่จำกัด IP ซ้ำ)"]],
+    ["본인 계정 운영 · 고정 IP가 필요할 때",["본인 계정 운영 · 고정 IP가 필요할 때", "运营自己的账号 · 需要固定 IP 时", "For your own accounts · when you need a fixed IP", "自分のアカウント運用 · 固定IPが必要な時", "Quản lý tài khoản riêng · khi cần IP cố định", "Untuk akun sendiri · saat perlu IP tetap", "ดูแลบัญชีของตนเอง · เมื่อต้องการ IP คงที่"]],
+    ["ADB 명령 · 스크린샷 수집",["ADB 명령 · 스크린샷 수집", "ADB 命令 · 截图采集", "ADB commands · screenshot capture", "ADBコマンド · スクリーンショット取得", "Lệnh ADB · chụp màn hình", "Perintah ADB · tangkapan layar", "คำสั่ง ADB · เก็บภาพหน้าจอ"]],
+    ["고사양 3D 앱 · 기업 테스트용",["고사양 3D 앱 · 기업 테스트용", "高配置 3D 应用 · 企业测试", "Demanding 3D apps · business testing", "高負荷3Dアプリ · 企業テスト向け", "Ứng dụng 3D nặng · kiểm thử doanh nghiệp", "Aplikasi 3D berat · pengujian bisnis", "แอป 3D สเปกสูง · ทดสอบสำหรับองค์กร"]],
+    ["월 #회 스크립트 · 세팅 대행",["월 #회 스크립트 · 세팅 대행", "每月 # 次脚本·设置代办", "Script and setup help, # time a month", "月#回のスクリプト・設定代行", "Hỗ trợ script · cài đặt # lần mỗi tháng", "Bantuan skrip · pengaturan # kali per bulan", "ช่วยตั้งค่าและสคริปต์เดือนละ # ครั้ง"]],
+    ["#시간 문의 접수 · 운영시간 내 대응",["#시간 문의 접수 · 운영시간 내 대응", "# 小时接收咨询 · 营业时间内回复", "Inquiries accepted # hours · answered during service hours", "#時間問い合わせ受付 · 営業時間内に対応", "Nhận câu hỏi # giờ · trả lời trong giờ làm việc", "Pertanyaan diterima # jam · dijawab pada jam layanan", "รับคำถาม # ชั่วโมง · ตอบในเวลาทำการ"]],
+    ["다기기 세트 구성 가능",["다기기 세트 구성 가능", "可配置多设备组合", "Multi-phone sets available", "複数端末のセット構成可", "Có thể ghép bộ nhiều máy", "Tersedia paket multi-ponsel", "จัดชุดหลายเครื่องได้"]],
+    ["자주 묻는 질문",["자주 묻는 질문", "常见问题", "Frequently asked questions", "よくある質問", "Câu hỏi thường gặp", "Pertanyaan umum", "คำถามที่พบบ่อย"]],
+    ["추가 문의는 운영시간 내 카톡 채널로 안내해 드립니다.",["추가 문의는 운영시간 내 카톡 채널로 안내해 드립니다.", "如有其他问题，请在营业时间内通过 KakaoTalk 咨询。", "For anything else, ask us on KakaoTalk during service hours.", "その他のご質問は営業時間内にKakaoTalkでご案内します。", "Câu hỏi khác được trả lời qua KakaoTalk trong giờ làm việc.", "Pertanyaan lain dijawab lewat KakaoTalk pada jam layanan.", "สอบถามเพิ่มเติมทาง KakaoTalk ในเวลาทำการ"]],
+    ["결제는 어떻게 하나요?",["결제는 어떻게 하나요?", "如何付款？", "How do I pay?", "支払い方法は？", "Thanh toán thế nào?", "Bagaimana cara membayar?", "ชำระเงินอย่างไร"]],
+    ["체험은 어떻게 시작하나요?",["체험은 어떻게 시작하나요?", "如何开始体验？", "How do I start a trial?", "体験はどうやって始めますか？", "Bắt đầu dùng thử thế nào?", "Bagaimana memulai uji coba?", "เริ่มทดลองใช้อย่างไร"]],
+    ["라이트의 공용 IP와 스탠다드의 전용 IP는 뭐가 다른가요?",["라이트의 공용 IP와 스탠다드의 전용 IP는 뭐가 다른가요?", "轻量版的共享 IP 与标准版的专用 IP 有何不同？", "How do Lite's shared IP and Standard's dedicated IP differ?", "ライトの共有IPとスタンダードの専用IPの違いは？", "IP dùng chung của Lite khác gì IP riêng của Standard?", "Apa beda IP bersama Lite dan IP khusus Standard?", "IP ร่วมของ Lite ต่างจาก IP เฉพาะของ Standard อย่างไร"]],
+    ["라이트 요금제는 여러 이용자가 같은 한국 출구 IP를 함께 사용합니다. 그래서 다른 이용자와 IP가 겹칠 수 있고, 동일 IP 다중 접속을 막거나 제재하는 게임·계정 운영에는 맞지 않습니다. 본인 계정이나 게임용으로 쓰신다면 기기마다 #:# 전용 한국 IP가 붙는",["라이트 요금제는 여러 이용자가 같은 한국 출구 IP를 함께 사용합니다. 그래서 다른 이용자와 IP가 겹칠 수 있고, 동일 IP 다중 접속을 막거나 제재하는 게임·계정 운영에는 맞지 않습니다. 본인 계정이나 게임용으로 쓰신다면 기기마다 #:# 전용 한국 IP가 붙는", "轻量版由多位用户共用同一韩国出口 IP，可能与其他用户重复，不适合限制同一 IP 多重登录的游戏或账号运营。如用于自己的账号或游戏，请选择每台设备配有 #:# 专用韩国 IP 的", "On Lite, several users share the same Korean exit IP, so it may overlap with others and does not suit games or accounts that restrict many logins from one IP. For your own accounts or games, choose a plan with a #:# dedicated Korean IP per phone:", "ライトは複数の利用者が同じ韓国の出口IPを共有します。そのため他の利用者とIPが重なることがあり、同一IPからの多重接続を制限するゲームやアカウント運用には向きません。ご自身のアカウントやゲーム用には、端末ごとに#:#の専用韓国IPが付く", "Với Lite, nhiều người dùng chung một IP Hàn Quốc nên có thể trùng IP, không phù hợp với game hoặc tài khoản hạn chế nhiều lượt đăng nhập cùng IP. Nếu dùng cho tài khoản riêng hoặc chơi game, hãy chọn gói có IP Hàn Quốc riêng #:# cho mỗi máy:", "Di Lite, beberapa pengguna memakai IP Korea yang sama sehingga bisa tumpang tindih dan tidak cocok untuk game atau akun yang membatasi banyak login dari satu IP. Untuk akun sendiri atau game, pilih paket dengan IP Korea khusus #:# per ponsel:", "แพ็กเกจ Lite ผู้ใช้หลายคนใช้ IP เกาหลีร่วมกัน จึงอาจซ้ำกับผู้อื่นและไม่เหมาะกับเกมหรือบัญชีที่จำกัดการเข้าใช้หลายครั้งจาก IP เดียว หากใช้กับบัญชีของตนเองหรือเล่นเกม โปรดเลือกแพ็กเกจที่มี IP เกาหลีเฉพาะ #:# ต่อเครื่อง:"]],
+    ["스탠다드 이상",["스탠다드 이상", "标准版或以上套餐", "Standard or higher", "スタンダード以上", "Standard trở lên", "Standard atau lebih tinggi", "Standard ขึ้นไป"]],
+    ["을 선택해 주세요. 공용 IP 선택으로 인한 서비스 내 제한·제재는 환불 사유에 해당하지 않습니다.",["을 선택해 주세요. 공용 IP 선택으로 인한 서비스 내 제한·제재는 환불 사유에 해당하지 않습니다.", "。因选择共享 IP 而在服务内受到的限制不属于退款理由。", ". Restrictions inside a service caused by choosing a shared IP are not grounds for a refund.", "をお選びください。共有IPを選んだことによるサービス内の制限は返金の対象になりません。", ". Hạn chế trong dịch vụ do chọn IP dùng chung không phải là lý do hoàn tiền.", ". Pembatasan di dalam layanan akibat memilih IP bersama bukan alasan pengembalian dana.", " ข้อจำกัดในบริการที่เกิดจากการเลือก IP ร่วมไม่ถือเป็นเหตุให้คืนเงิน"]],
+    ["여러 대가 필요하면요?",["여러 대가 필요하면요?", "需要多台怎么办？", "What if I need several phones?", "複数台が必要な場合は？", "Nếu cần nhiều máy thì sao?", "Bagaimana jika perlu beberapa ponsel?", "หากต้องการหลายเครื่อง"]],
+    ["화면이 멈추거나 접속이 끊깁니다.",["화면이 멈추거나 접속이 끊깁니다.", "画面卡住或连接中断。", "The screen freezes or the connection drops.", "画面が止まる、接続が切れる場合は？", "Màn hình bị đứng hoặc mất kết nối.", "Layar macet atau koneksi terputus.", "หน้าจอค้างหรือการเชื่อมต่อหลุด"]],
+    ["앱 상태, 기기 또는 네트워크에 따라 접속이 중단될 수 있습니다. 카톡으로 알려주시면 확인하고, 필요한 경우 정상 기기로 교체합니다. 남은 이용 기간은 유지됩니다.",["앱 상태, 기기 또는 네트워크에 따라 접속이 중단될 수 있습니다. 카톡으로 알려주시면 확인하고, 필요한 경우 정상 기기로 교체합니다. 남은 이용 기간은 유지됩니다.", "连接可能因应用状态、设备或网络而中断。请通过 KakaoTalk 告知，我们会检查并在必要时更换正常设备。剩余期限保持不变。", "Access can stop because of the app, the phone or the network. Tell us on KakaoTalk; we check and replace the phone if needed. Your remaining time is kept.", "アプリの状態、端末、ネットワークにより接続が中断することがあります。KakaoTalkでお知らせいただければ確認し、必要に応じて正常な端末に交換します。残りの期間は維持されます。", "Kết nối có thể gián đoạn do ứng dụng, máy hoặc mạng. Hãy báo qua KakaoTalk, chúng tôi sẽ kiểm tra và đổi máy khi cần. Thời gian còn lại được giữ nguyên.", "Akses dapat terhenti karena aplikasi, ponsel, atau jaringan. Beri tahu lewat KakaoTalk; kami periksa dan ganti ponsel bila perlu. Sisa waktu tetap berlaku.", "การเชื่อมต่ออาจหยุดเพราะแอป เครื่อง หรือเครือข่าย แจ้งทาง KakaoTalk เราจะตรวจสอบและเปลี่ยนเครื่องให้หากจำเป็น เวลาที่เหลือยังคงเดิม"]],
+    ["만료 전 연장하면 쓰던 기기 그대로 쓸 수 있나요?",["만료 전 연장하면 쓰던 기기 그대로 쓸 수 있나요?", "到期前续期可以继续使用原设备吗？", "If I extend before it ends, do I keep the same phone?", "期限前に延長すれば同じ端末を使い続けられますか？", "Gia hạn trước khi hết hạn thì có giữ nguyên máy không?", "Jika diperpanjang sebelum berakhir, apakah ponselnya tetap sama?", "หากต่ออายุก่อนหมดเวลา ใช้เครื่องเดิมต่อได้หรือไม่"]],
+    ["#대",["#대", "# 台", "# phone(s)", "#台", "# máy", "# ponsel", "# เครื่อง"]],
+    ["#원",["#원", "# 韩元", "KRW #", "#ウォン", "# KRW", "KRW #", "# วอน"]],
+    ["월 #원꼴",["월 #원꼴", "约合每月 # 韩元", "about KRW # / month", "月あたり約 #ウォン", "khoảng # KRW / tháng", "sekitar KRW # / bulan", "ประมาณ # วอน / เดือน"]],
+    ["결제 방식",["결제 방식", "付款方式", "How to pay", "支払い方法", "Hình thức thanh toán", "Cara bayar", "วิธีชำระเงิน"]],
+    ["기기 수",["기기 수", "设备数量", "Number of phones", "台数", "Số thiết bị", "Jumlah ponsel", "จำนวนเครื่อง"]],
+    ["#개월 일시불",["#개월 일시불", "# 个月一次性付款", "# month, one payment", "#か月 一括払い", "# tháng, trả một lần", "# bulan, sekali bayar", "# เดือน จ่ายครั้งเดียว"]],
+    ["#개월 선결제",["#개월 선결제", "预付 # 个月", "# months prepaid", "#か月 前払い", "Trả trước # tháng", "Prabayar # bulan", "จ่ายล่วงหน้า # เดือน"]],
+    ["매월 자동 연장",["매월 자동 연장", "每月自动续期", "Renews every month", "毎月自動更新", "Tự động gia hạn hằng tháng", "Diperpanjang tiap bulan", "ต่ออายุอัตโนมัติทุกเดือน"]],
+    ["준비 중",["준비 중", "准备中", "Coming soon", "準備中", "Sắp có", "Segera hadir", "เร็ว ๆ นี้"]],
+    ["매월 결제",["매월 결제", "每月付款", "Paid every month", "毎月払い", "Trả hằng tháng", "Bayar tiap bulan", "จ่ายทุกเดือน"]],
+    ["한 번만 결제",["한 번만 결제", "仅付款一次", "Paid once", "1回のみのお支払い", "Chỉ trả một lần", "Sekali bayar", "จ่ายครั้งเดียว"]],
+    ["자동 결제 없음",["자동 결제 없음", "无自动扣款", "No automatic payment", "自動決済なし", "Không tự động trừ tiền", "Tanpa pembayaran otomatis", "ไม่มีการหักเงินอัตโนมัติ"]],
+    ["라이트",["라이트", "轻量版", "Lite", "ライト", "Lite", "Lite", "Lite"]],
+    ["스탠다드",["스탠다드", "标准版", "Standard", "スタンダード", "Standard", "Standard", "Standard"]],
+    ["프리미엄",["프리미엄", "高级版", "Premium", "プレミアム", "Premium", "Premium", "Premium"]],
+    ["원",["원", "韩元", "KRW", "ウォン", "KRW", "KRW", "วอน"]],
+    ["#~#원",["#~#원", "#~# 韩元", "KRW #–#", "#~#ウォン", "#–# KRW", "KRW #–#", "#–# วอน"]],
+    ["(스탠다드 월 #원)",["(스탠다드 월 #원)", "（标准版每月 # 韩元）", "(Standard: KRW # / month)", "（スタンダード 月 #ウォン）", "(Standard: # KRW / tháng)", "(Standard: KRW # / bulan)", "(Standard: # วอน / เดือน)"]],
+    ["(오픈 특가)",["(오픈 특가)", "（开业特价）", "(opening price)", "（オープン特価）", "(giá khai trương)", "(harga pembukaan)", "(ราคาเปิดตัว)"]],
+    ["오픈 특가",["오픈 특가", "开业特价", "Opening price", "オープン特価", "Giá khai trương", "Harga pembukaan", "ราคาเปิดตัว"]],
+    ["추천 요금제",["추천 요금제", "推荐套餐", "Recommended", "おすすめプラン", "Gói đề xuất", "Disarankan", "แพ็กเกจแนะนำ"]],
+    ["#% 할인",["#% 할인", "优惠 #%", "#% off", "#%割引", "Giảm #%", "Diskon #%", "ลด #%"]],
+    ["정가보다 #% 이상 저렴",["정가보다 #% 이상 저렴", "比原价低 #% 以上", "at least #% off", "定価より#%以上お得", "Rẻ hơn ít nhất #%", "Hemat minimal #%", "ถูกกว่าอย่างน้อย #%"]],
+    ["부가세 포함",["부가세 포함", "含增值税", "VAT included", "付加価値税込み", "Đã gồm VAT", "Termasuk PPN", "รวม VAT แล้ว"]],
+    ["언제든 해지",["언제든 해지", "随时可取消", "Cancel any time", "いつでも解約可", "Hủy bất cứ lúc nào", "Batal kapan saja", "ยกเลิกได้ทุกเมื่อ"]],
+    ["일반 월 정가",["일반 월 정가", "每月原价", "Regular monthly price", "通常の月額定価", "Giá gốc hằng tháng", "Harga normal per bulan", "ราคาปกติต่อเดือน"]],
+    ["이 요금제의 특징",["이 요금제의 특징", "套餐特点", "What this plan adds", "このプランの特長", "Điểm riêng của gói này", "Keunggulan paket ini", "จุดเด่นของแพ็กเกจนี้"]],
+    ["모든 요금제 공통",["모든 요금제 공통", "所有套餐均包含", "Included in every plan", "全プラン共通", "Có trong mọi gói", "Ada di semua paket", "รวมอยู่ในทุกแพ็กเกจ"]],
+    ["정기결제 준비 중",["정기결제 준비 중", "定期付款准备中", "Monthly payment coming soon", "定期払いは準備中", "Thanh toán hằng tháng sắp có", "Pembayaran bulanan segera hadir", "ชำระรายเดือนเร็ว ๆ นี้"]],
+    ["기본 사양 폰",["기본 사양 폰", "标准配置手机", "Standard-spec phone", "標準スペックの端末", "Máy cấu hình tiêu chuẩn", "Ponsel spesifikasi standar", "เครื่องสเปกมาตรฐาน"]],
+    ["고급 사양 폰",["고급 사양 폰", "高配置手机", "High-spec phone", "高スペックの端末", "Máy cấu hình cao", "Ponsel spesifikasi tinggi", "เครื่องสเปกสูง"]],
+    ["우선 장애 대응",["우선 장애 대응", "优先处理故障", "Priority support for faults", "障害対応を優先", "Ưu tiên xử lý sự cố", "Prioritas penanganan gangguan", "ดูแลปัญหาก่อนใคร"]],
+    ["안드로이드 실기기 #대",["안드로이드 실기기 #대", "# 台安卓真机", "# real Android phone", "Android実機 #台", "# điện thoại Android thật", "# ponsel Android asli", "มือถือ Android จริง # เครื่อง"]],
+    ["리모트랙 웹 원격제어",["리모트랙 웹 원격제어", "RemoteRack 网页远程控制", "RemoteRack web remote control", "RemoteRackのWeb遠隔操作", "Điều khiển từ xa qua web RemoteRack", "Kendali jarak jauh web RemoteRack", "ควบคุมระยะไกลผ่านเว็บ RemoteRack"]],
+    ["#시간 상시 구동",["#시간 상시 구동", "# 小时持续运行", "Runs # hours a day", "#時間稼働", "Hoạt động # giờ", "Aktif # jam", "ทำงานตลอด # ชั่วโมง"]],
+    ["파일 · 앱(APK) 전송",["파일 · 앱(APK) 전송", "文件·应用(APK)传输", "File and app (APK) transfer", "ファイル・アプリ(APK)転送", "Truyền tệp · ứng dụng (APK)", "Transfer file · aplikasi (APK)", "ส่งไฟล์ · แอป (APK)"]],
+    ["만료 #일 전 안내",["만료 #일 전 안내", "到期前 # 天提醒", "Reminder # day before it ends", "期限の#日前にお知らせ", "Nhắc trước khi hết hạn # ngày", "Pengingat # hari sebelum berakhir", "แจ้งเตือนก่อนหมดอายุ # วัน"]],
+    ["공용 출구 IP (다른 이용자와 IP 겹칠 수 있음)",["공용 출구 IP (다른 이용자와 IP 겹칠 수 있음)", "共享出口 IP（可能与其他用户相同）", "Shared exit IP (may overlap with other users)", "共有IP（他の利用者と重なる場合あり）", "IP dùng chung (có thể trùng người khác)", "IP bersama (bisa sama dengan pengguna lain)", "IP ร่วม (อาจซ้ำกับผู้ใช้อื่น)"]],
+    ["전용 한국 IP #:#",["전용 한국 IP #:#", "专用韩国 IP #:#", "Dedicated Korean IP, #:#", "専用の韓国IP #:#", "IP Hàn Quốc riêng #:#", "IP Korea khusus #:#", "IP เกาหลีเฉพาะ #:#"]],
+    ["가입하면 #시간 무료체험 · 체험 후 자동 결제 없음",["가입하면 #시간 무료체험 · 체험 후 자동 결제 없음", "注册即可免费体验 # 小时 · 体验后不会自动扣款", "#-hour free trial when you sign up · no automatic charge after it", "登録で#時間無料体験 · 体験後の自動決済なし", "Dùng thử miễn phí # giờ khi đăng ký · không tự động trừ tiền sau đó", "Coba gratis # jam saat mendaftar · tanpa tagihan otomatis sesudahnya", "สมัครแล้วทดลองฟรี # ชั่วโมง · ไม่มีการหักเงินอัตโนมัติหลังทดลอง"]],
+    ["일시불은 자동 결제 없음 · 매월 자동 연장은 선택 · 만료 #일 전 안내",["일시불은 자동 결제 없음 · 매월 자동 연장은 선택 · 만료 #일 전 안내", "一次性付款不会自动扣款 · 每月自动续期可选 · 到期前 # 天提醒", "One-time payments never renew · monthly renewal is optional · reminder # day before it ends", "一括払いは自動決済なし · 毎月自動更新は任意 · 期限の#日前にお知らせ", "Trả một lần không tự gia hạn · gia hạn hằng tháng là tùy chọn · nhắc trước # ngày", "Sekali bayar tidak diperpanjang otomatis · perpanjangan bulanan opsional · pengingat # hari sebelumnya", "จ่ายครั้งเดียวไม่ต่ออายุอัตโนมัติ · ต่ออายุรายเดือนเลือกได้ · แจ้งเตือนก่อน # วัน"]],
+    ["리모트랙 요금은 #대 · #개월 일시불(#일) · 부가세 포함 기준입니다. 다른 서비스의 요금·기기 환경·응답 속도는 업체마다 다릅니다. 실제 이용 환경은 무료체험으로 확인해 주세요.",["리모트랙 요금은 #대 · #개월 일시불(#일) · 부가세 포함 기준입니다. 다른 서비스의 요금·기기 환경·응답 속도는 업체마다 다릅니다. 실제 이용 환경은 무료체험으로 확인해 주세요.", "RemoteRack 价格以 # 台 · # 个月一次性付款（# 天）· 含增值税为准。其他服务的价格、设备环境和响应速度因商家而异。请通过免费体验确认实际环境。", "RemoteRack prices are for # phone, # month paid once (# days), VAT included. Prices, devices and response times differ by provider. Use the free trial to check for yourself.", "RemoteRackの料金は#台・#か月一括払い（#日）・付加価値税込みです。他社の料金、端末環境、応答速度は事業者により異なります。実際の環境は無料体験でご確認ください。", "Giá RemoteRack tính cho # máy, # tháng trả một lần (# ngày), đã gồm VAT. Giá, thiết bị và tốc độ của dịch vụ khác tùy nhà cung cấp. Hãy dùng thử miễn phí để kiểm tra.", "Harga RemoteRack untuk # ponsel, # bulan sekali bayar (# hari), termasuk PPN. Harga, perangkat, dan kecepatan layanan lain berbeda-beda. Silakan coba gratis untuk memastikan.", "ราคา RemoteRack คิดต่อ # เครื่อง # เดือน จ่ายครั้งเดียว (# วัน) รวม VAT ราคา อุปกรณ์ และความเร็วของบริการอื่นต่างกันไป โปรดทดลองฟรีเพื่อตรวจสอบ"]],
+    ["모든 가격은 기기 #대 기준이며 부가세를 포함한 최종 결제금액입니다. 결제수단에 따라 더 받지 않습니다.",["모든 가격은 기기 #대 기준이며 부가세를 포함한 최종 결제금액입니다. 결제수단에 따라 더 받지 않습니다.", "所有价格均按 # 台设备计算，为含增值税的最终付款金额。不会因付款方式另行加价。", "All prices are for # phone and are the final amount, VAT included. No payment method costs extra.", "価格はすべて端末#台あたりで、付加価値税を含む最終お支払い額です。支払い手段による追加料金はありません。", "Mọi giá tính cho # máy và là số tiền cuối cùng, đã gồm VAT. Không phụ thu theo hình thức thanh toán.", "Semua harga untuk # ponsel dan merupakan jumlah akhir termasuk PPN. Tidak ada biaya tambahan menurut cara bayar.", "ราคาทั้งหมดคิดต่อ # เครื่อง เป็นยอดชำระสุดท้ายรวม VAT ไม่มีค่าใช้จ่ายเพิ่มตามวิธีชำระเงิน"]],
+    ["#대 기준 총 결제액과 월 환산 금액입니다. 할인은 서로 더해지지 않으며, 고른 결제 방식의 가격 하나만 적용됩니다.",["#대 기준 총 결제액과 월 환산 금액입니다. 할인은 서로 더해지지 않으며, 고른 결제 방식의 가격 하나만 적용됩니다.", "按 # 台计算的付款总额及每月折算金额。优惠不可叠加，仅适用所选付款方式的价格。", "Total payment and its monthly equivalent for # phone. Discounts do not add up; only the price of the way you choose applies.", "#台あたりのお支払い総額と月換算額です。割引は併用されず、選んだ支払い方法の価格だけが適用されます。", "Tổng thanh toán và số tiền quy đổi mỗi tháng cho # máy. Các ưu đãi không cộng dồn; chỉ áp dụng giá của hình thức bạn chọn.", "Total pembayaran dan setara per bulan untuk # ponsel. Diskon tidak digabung; hanya harga cara bayar pilihan Anda yang berlaku.", "ยอดชำระรวมและยอดเฉลี่ยต่อเดือนสำหรับ # เครื่อง ส่วนลดใช้ร่วมกันไม่ได้ ใช้ราคาตามวิธีชำระที่เลือกเท่านั้น"]],
+    ["일시불 (#·#·#·#개월)",["일시불 (#·#·#·#개월)", "一次性付款（#·#·#·# 个月）", "One payment (#, #, # or # months)", "一括払い（#·#·#·#か月）", "Trả một lần (#, #, # hoặc # tháng)", "Sekali bayar (#, #, #, atau # bulan)", "จ่ายครั้งเดียว (#, #, # หรือ # เดือน)"]],
+    ["한 번만 결제하고, 기간이 끝나도 자동으로 다시 결제되지 않습니다. #개월은 #일입니다.",["한 번만 결제하고, 기간이 끝나도 자동으로 다시 결제되지 않습니다. #개월은 #일입니다.", "仅付款一次，到期后不会自动再次扣款。# 个月为 # 天。", "You pay once and are not charged again when the period ends. # month is # days.", "お支払いは1回のみで、期間が終わっても自動で再決済されません。#か月は#日です。", "Bạn chỉ trả một lần và không bị trừ tiền lại khi hết hạn. # tháng là # ngày.", "Anda membayar sekali dan tidak ditagih lagi saat masa berakhir. # bulan adalah # hari.", "จ่ายครั้งเดียว ไม่มีการเรียกเก็บซ้ำเมื่อครบกำหนด # เดือนเท่ากับ # วัน"]],
+    ["매월 자동 연장 (선택)",["매월 자동 연장 (선택)", "每月自动续期（可选）", "Monthly renewal (optional)", "毎月自動更新（任意）", "Gia hạn hằng tháng (tùy chọn)", "Perpanjangan bulanan (opsional)", "ต่ออายุรายเดือน (ไม่บังคับ)"]],
+    ["동의한 분만 매월 같은 날 결제되고 쓰던 기기가 한 달씩 이어집니다. 콘솔에서 언제든 해지할 수 있고, 이미 결제한 기간은 끝까지 씁니다.",["동의한 분만 매월 같은 날 결제되고 쓰던 기기가 한 달씩 이어집니다. 콘솔에서 언제든 해지할 수 있고, 이미 결제한 기간은 끝까지 씁니다.", "仅对同意的用户在每月同一天扣款，原设备逐月续期。可随时在控制台取消，已付款的期限可使用至到期。", "Only if you agree: you are charged on the same day every month and keep your phone for another month. Cancel any time in the console and keep the time you have paid for.", "同意した方だけ毎月同じ日に決済され、使用中の端末が1か月ずつ延長されます。コンソールでいつでも解約でき、支払い済みの期間は最後まで使えます。", "Chỉ khi bạn đồng ý: trừ tiền vào cùng một ngày mỗi tháng và giữ máy đang dùng thêm một tháng. Hủy bất cứ lúc nào trong bảng điều khiển, vẫn dùng hết thời gian đã trả.", "Hanya jika Anda setuju: ditagih pada tanggal yang sama tiap bulan dan ponsel Anda berlanjut sebulan lagi. Batalkan kapan saja di konsol; waktu yang sudah dibayar tetap berlaku.", "เฉพาะผู้ที่ยินยอมเท่านั้น จะหักเงินวันเดียวกันทุกเดือนและใช้เครื่องเดิมต่ออีกหนึ่งเดือน ยกเลิกได้ทุกเมื่อในคอนโซล ช่วงเวลาที่ชำระแล้วยังใช้ได้จนครบ"]],
+    ["정기결제는 준비 중입니다. 지금은 일시불로 이용해 주세요.",["정기결제는 준비 중입니다. 지금은 일시불로 이용해 주세요.", "定期付款正在准备中。目前请使用一次性付款。", "Monthly payment is not available yet. Please use a one-time payment for now.", "定期払いは準備中です。現在は一括払いをご利用ください。", "Thanh toán hằng tháng chưa sẵn sàng. Hiện vui lòng trả một lần.", "Pembayaran bulanan belum tersedia. Untuk saat ini gunakan sekali bayar.", "การชำระรายเดือนยังไม่พร้อม ขณะนี้โปรดใช้แบบจ่ายครั้งเดียว"]],
+    ["#대까지 바로 주문할 수 있고, 더 필요하시면 카톡 채널로 견적을 드립니다.",["#대까지 바로 주문할 수 있고, 더 필요하시면 카톡 채널로 견적을 드립니다.", "最多可直接订购 # 台，如需更多请通过 KakaoTalk 询价。", "Order up to # phones directly; for more, ask us for a quote on KakaoTalk.", "#台まで直接注文できます。それ以上はKakaoTalkでお見積もりします。", "Đặt trực tiếp tối đa # máy; cần nhiều hơn, hãy hỏi báo giá qua KakaoTalk.", "Pesan langsung hingga # ponsel; untuk lebih banyak, minta penawaran lewat KakaoTalk.", "สั่งได้โดยตรงสูงสุด # เครื่อง หากต้องการมากกว่านี้ ขอใบเสนอราคาทาง KakaoTalk"]],
+    ["마음에 들면 콘솔의 ‘주문하기’에서 요금제, 기기 수, 결제 방식을 고르고 카드·간편결제로 결제합니다.",["마음에 들면 콘솔의 ‘주문하기’에서 요금제, 기기 수, 결제 방식을 고르고 카드·간편결제로 결제합니다.", "满意的话，在控制台的“下单”中选择套餐、设备数量和付款方式，并用银行卡或快捷支付付款。", "If you like it, choose a plan, number of phones and way to pay under Order in the console, then pay by card or easy pay.", "気に入ったら、コンソールの「注文する」でプラン、台数、支払い方法を選び、カード・簡単決済でお支払いください。", "Nếu hài lòng, chọn gói, số máy và hình thức thanh toán ở mục đặt thuê trong bảng điều khiển rồi trả bằng thẻ hoặc thanh toán nhanh.", "Jika cocok, pilih paket, jumlah ponsel, dan cara bayar di menu pesan pada konsol, lalu bayar dengan kartu atau bayar cepat.", "หากพอใจ เลือกแพ็กเกจ จำนวนเครื่อง และวิธีชำระเงินในเมนูสั่งซื้อของคอนโซล แล้วชำระด้วยบัตรหรือวิธีชำระง่าย"]],
+    ["상담 없이 한 대부터 시작합니다. 가입하고 요금제를 골라 결제하면 됩니다. #대까지 한 번에 주문할 수 있습니다.",["상담 없이 한 대부터 시작합니다. 가입하고 요금제를 골라 결제하면 됩니다. #대까지 한 번에 주문할 수 있습니다.", "无需咨询，一台起租。注册、选择套餐并付款即可。一次最多可订购 # 台。", "Start with one phone, no consultation needed. Sign up, choose a plan and pay. You can order up to # phones at once.", "相談なしで1台から始められます。登録してプランを選び、お支払いください。一度に#台まで注文できます。", "Bắt đầu từ một máy, không cần tư vấn. Đăng ký, chọn gói và thanh toán. Đặt tối đa # máy một lần.", "Mulai dari satu ponsel tanpa konsultasi. Daftar, pilih paket, dan bayar. Bisa memesan hingga # ponsel sekaligus.", "เริ่มได้ตั้งแต่หนึ่งเครื่องโดยไม่ต้องปรึกษา สมัคร เลือกแพ็กเกจ แล้วชำระเงิน สั่งได้สูงสุดครั้งละ # เครื่อง"]],
+    ["가입하고 로그인한 뒤 콘솔의 ‘주문하기’에서 요금제, 기기 수, 결제 방식을 고르고 카드·간편결제로 결제합니다. 결제가 확인되면 기기를 준비하고, 준비가 끝난 때부터 이용 시간이 갑니다. 사업자 고객의 세금계산서 발행 등은 별도로 안내드립니다.",["가입하고 로그인한 뒤 콘솔의 ‘주문하기’에서 요금제, 기기 수, 결제 방식을 고르고 카드·간편결제로 결제합니다. 결제가 확인되면 기기를 준비하고, 준비가 끝난 때부터 이용 시간이 갑니다. 사업자 고객의 세금계산서 발행 등은 별도로 안내드립니다.", "注册并登录后，在控制台的“下单”中选择套餐、设备数量和付款方式，并用银行卡或快捷支付付款。确认付款后准备设备，准备完成后开始计时。企业客户的税务发票等另行说明。", "Sign up, log in, choose a plan, number of phones and way to pay under Order in the console, and pay by card or easy pay. We prepare your phone once payment is confirmed, and your time starts when it is ready. Tax invoices for business customers are handled separately.", "登録してログイン後、コンソールの「注文する」でプラン、台数、支払い方法を選び、カード・簡単決済でお支払いください。確認後に端末を準備し、準備が終わった時から利用時間が始まります。事業者向けの税金計算書は別途ご案内します。", "Đăng ký, đăng nhập, chọn gói, số máy và hình thức thanh toán rồi trả bằng thẻ hoặc thanh toán nhanh. Máy được chuẩn bị khi xác nhận thanh toán và thời gian tính từ khi máy sẵn sàng. Hóa đơn thuế cho doanh nghiệp được hướng dẫn riêng.", "Daftar, masuk, pilih paket, jumlah ponsel, dan cara bayar, lalu bayar dengan kartu atau bayar cepat. Ponsel disiapkan setelah pembayaran dikonfirmasi dan waktu dihitung sejak siap. Faktur pajak untuk bisnis ditangani terpisah.", "สมัครและเข้าสู่ระบบ เลือกแพ็กเกจ จำนวนเครื่อง และวิธีชำระเงิน แล้วชำระด้วยบัตรหรือวิธีชำระง่าย เมื่อยืนยันการชำระแล้วจะเตรียมเครื่อง และเริ่มนับเวลาเมื่อเครื่องพร้อม ใบกำกับภาษีสำหรับธุรกิจแจ้งแยกต่างหาก"]],
+    ["가입하고 로그인하면 ‘#시간 무료체험하기’ 버튼이 보입니다. 누르면 빈 기기로 바로 시작하고, 그때부터 #시간이 갑니다. 처음 한 번만 쓸 수 있으며, 빈 기기가 없으면 잠시 뒤 다시 시도해 주세요. 끝나면 기기에 저장한 내용은 지워집니다. 체험은 정기결제와 관계가 없고, 끝난 뒤 자동으로 결제되지 않습니다.",["가입하고 로그인하면 ‘#시간 무료체험하기’ 버튼이 보입니다. 누르면 빈 기기로 바로 시작하고, 그때부터 #시간이 갑니다. 처음 한 번만 쓸 수 있으며, 빈 기기가 없으면 잠시 뒤 다시 시도해 주세요. 끝나면 기기에 저장한 내용은 지워집니다. 체험은 정기결제와 관계가 없고, 끝난 뒤 자동으로 결제되지 않습니다.", "注册并登录后会看到“# 小时免费体验”按钮。点击后立即使用空闲设备，并开始计时 # 小时。仅限首次使用；如无空闲设备，请稍后再试。结束后设备中保存的内容会被清除。体验与定期付款无关，结束后不会自动扣款。", "Sign up and log in to see the #-hour free trial button. Press it to start on a free phone; the # hour begins then. It can be used once. If no phone is free, please try again later. Anything saved on the phone is erased afterwards. The trial has nothing to do with monthly payment and you are not charged when it ends.", "登録してログインすると「#時間無料体験」ボタンが表示されます。押すと空いている端末ですぐ始まり、その時から#時間です。利用は初回のみで、空きがない場合は後でもう一度お試しください。終了後、端末に保存した内容は消去されます。体験は定期払いとは関係なく、終了後に自動決済されることはありません。", "Đăng ký và đăng nhập để thấy nút dùng thử miễn phí # giờ. Nhấn để bắt đầu ngay với máy trống; # giờ tính từ lúc đó. Chỉ dùng được một lần; nếu không có máy trống, hãy thử lại sau. Dữ liệu trên máy sẽ bị xóa khi kết thúc. Dùng thử không liên quan đến thanh toán hằng tháng và không bị trừ tiền sau đó.", "Daftar dan masuk untuk melihat tombol coba gratis # jam. Tekan untuk mulai di ponsel kosong; # jam dihitung sejak itu. Hanya sekali; jika tidak ada ponsel kosong, coba lagi nanti. Isi ponsel dihapus setelah selesai. Uji coba tidak terkait pembayaran bulanan dan tidak ada tagihan sesudahnya.", "สมัครและเข้าสู่ระบบแล้วจะเห็นปุ่มทดลองฟรี # ชั่วโมง กดเพื่อเริ่มใช้เครื่องว่างทันที และนับ # ชั่วโมงจากตอนนั้น ใช้ได้ครั้งเดียว หากไม่มีเครื่องว่างโปรดลองใหม่ภายหลัง ข้อมูลในเครื่องจะถูกลบเมื่อจบ การทดลองไม่เกี่ยวกับการชำระรายเดือน และไม่มีการหักเงินหลังจบ"]],
+    ["#대까지는 콘솔의 주문 화면에서 기기 수를 골라 한 번에 결제할 수 있습니다. 그보다 많으면 카톡 채널로 대수와 사용 목적을 알려주세요.",["#대까지는 콘솔의 주문 화면에서 기기 수를 골라 한 번에 결제할 수 있습니다. 그보다 많으면 카톡 채널로 대수와 사용 목적을 알려주세요.", "# 台以内可在控制台下单页面选择设备数量并一次付款。如需更多，请通过 KakaoTalk 告知台数和用途。", "For up to # phones, choose the number on the order screen in the console and pay at once. For more, tell us the number and purpose on KakaoTalk.", "#台まではコンソールの注文画面で台数を選び、まとめてお支払いいただけます。それ以上はKakaoTalkで台数と用途をお知らせください。", "Tối đa # máy: chọn số lượng ở màn hình đặt thuê và trả một lần. Nhiều hơn, hãy cho biết số máy và mục đích qua KakaoTalk.", "Hingga # ponsel: pilih jumlah di layar pesanan dan bayar sekaligus. Lebih dari itu, beri tahu jumlah dan tujuannya lewat KakaoTalk.", "ไม่เกิน # เครื่อง เลือกจำนวนในหน้าสั่งซื้อและชำระครั้งเดียว หากมากกว่านั้นแจ้งจำนวนและวัตถุประสงค์ทาง KakaoTalk"]],
+    ["네. 만료 전에 콘솔의 ‘주문하기’에서 쓰던 기기의 연장을 골라 결제해 주세요. 연장이 확인되면 기존 기기의 이용기간이 이어집니다. 연장하지 않으면 만료 후 기기가 반납·초기화되므로 필요한 자료는 미리 백업해 주세요. 일시불은 자동으로 다시 결제되지 않습니다.",["네. 만료 전에 콘솔의 ‘주문하기’에서 쓰던 기기의 연장을 골라 결제해 주세요. 연장이 확인되면 기존 기기의 이용기간이 이어집니다. 연장하지 않으면 만료 후 기기가 반납·초기화되므로 필요한 자료는 미리 백업해 주세요. 일시불은 자동으로 다시 결제되지 않습니다.", "可以。到期前在控制台的“下单”中选择原设备续期并付款，确认后使用期限将延续。若不续期，到期后设备会被收回并重置，请提前备份所需资料。一次性付款不会自动再次扣款。", "Yes. Before it ends, choose the extension for your phone under Order in the console and pay. Your period on the same phone continues. Without an extension the phone is returned and erased, so back up what you need. One-time payments are not charged again automatically.", "はい。期限前にコンソールの「注文する」で使用中の端末の延長を選び、お支払いください。確認後、同じ端末の利用期間が続きます。延長しない場合は端末が返却・初期化されるため、必要なデータは事前に保存してください。一括払いが自動で再決済されることはありません。", "Có. Trước khi hết hạn, chọn gia hạn máy đang dùng và thanh toán. Thời hạn trên cùng máy sẽ tiếp tục. Nếu không gia hạn, máy sẽ bị thu hồi và xóa, hãy sao lưu trước. Trả một lần không tự động trừ tiền lại.", "Ya. Sebelum berakhir, pilih perpanjangan ponsel Anda lalu bayar. Masa sewa di ponsel yang sama berlanjut. Tanpa perpanjangan ponsel dikembalikan dan dihapus, jadi cadangkan data Anda. Sekali bayar tidak ditagih ulang otomatis.", "ได้ ก่อนหมดอายุให้เลือกต่ออายุเครื่องเดิมแล้วชำระเงิน ระยะเวลาบนเครื่องเดิมจะต่อเนื่อง หากไม่ต่อ เครื่องจะถูกคืนและล้างข้อมูล โปรดสำรองข้อมูลไว้ก่อน แบบจ่ายครั้งเดียวไม่มีการเรียกเก็บซ้ำอัตโนมัติ"]],
+    ["매월 정기결제는 어떻게 되나요?",["매월 정기결제는 어떻게 되나요?", "每月定期付款如何进行？", "How does monthly payment work?", "毎月の定期払いはどうなりますか？", "Thanh toán hằng tháng hoạt động thế nào?", "Bagaimana pembayaran bulanan bekerja?", "การชำระรายเดือนทำงานอย่างไร"]],
+    ["원하는 분만 고르는 선택형 자동 연장입니다. 주문할 때 매월 결제 금액, 다음 결제일, 해지 방법을 확인하고 직접 동의해야 시작합니다. 카드는 PayApp 결제창에서 등록하며 리모트랙은 카드 번호를 받거나 저장하지 않습니다.",["원하는 분만 고르는 선택형 자동 연장입니다. 주문할 때 매월 결제 금액, 다음 결제일, 해지 방법을 확인하고 직접 동의해야 시작합니다. 카드는 PayApp 결제창에서 등록하며 리모트랙은 카드 번호를 받거나 저장하지 않습니다.", "这是可选的自动续期。下单时需确认每月付款金额、下次付款日和取消方法，并亲自同意后才会开始。银行卡在 PayApp 付款页面登记，RemoteRack 不会接收或保存卡号。", "It is an optional automatic renewal. It starts only after you check the monthly amount, next payment date and how to cancel, and agree yourself. You register your card on the PayApp page; RemoteRack never receives or stores the card number.", "希望する方だけが選ぶ自動更新です。注文時に毎月の金額、次回決済日、解約方法を確認し、ご自身で同意した場合のみ始まります。カードはPayAppの決済画面で登録し、RemoteRackがカード番号を受け取ったり保存したりすることはありません。", "Đây là gia hạn tự động tùy chọn. Chỉ bắt đầu sau khi bạn xem số tiền mỗi tháng, ngày thanh toán tiếp theo, cách hủy và tự đồng ý. Thẻ được đăng ký trên trang PayApp; RemoteRack không nhận hay lưu số thẻ.", "Ini perpanjangan otomatis opsional. Hanya dimulai setelah Anda memeriksa jumlah bulanan, tanggal pembayaran berikutnya, cara membatalkan, dan menyetujuinya sendiri. Kartu didaftarkan di halaman PayApp; RemoteRack tidak menerima atau menyimpan nomor kartu.", "เป็นการต่ออายุอัตโนมัติแบบเลือกได้ เริ่มเมื่อคุณตรวจยอดต่อเดือน วันชำระครั้งถัดไป วิธียกเลิก และยินยอมด้วยตนเองเท่านั้น ลงทะเบียนบัตรในหน้า PayApp โดย RemoteRack ไม่รับหรือเก็บหมายเลขบัตร"]],
+    ["매월 결제가 확인되면 쓰던 기기의 기간이 한 달 늘어납니다. 결제가 실패하면 문자로 알려 드리고, 이미 결제한 기간이 끝나면 접속이 끝납니다.",["매월 결제가 확인되면 쓰던 기기의 기간이 한 달 늘어납니다. 결제가 실패하면 문자로 알려 드리고, 이미 결제한 기간이 끝나면 접속이 끝납니다.", "每月付款确认后，原设备期限延长一个月。付款失败时会以短信通知，已付款的期限结束后访问即终止。", "Each confirmed payment adds a month on the same phone. If a payment fails we text you, and access ends when the time you paid for runs out.", "毎月の決済が確認されると、同じ端末の期間が1か月延びます。決済に失敗した場合はSMSでお知らせし、支払い済みの期間が終わると接続も終了します。", "Mỗi lần thanh toán được xác nhận sẽ thêm một tháng cho cùng máy. Nếu thất bại, chúng tôi nhắn tin và quyền truy cập kết thúc khi hết thời gian đã trả.", "Setiap pembayaran yang dikonfirmasi menambah sebulan di ponsel yang sama. Jika gagal, kami mengirim SMS dan akses berakhir saat masa yang dibayar habis.", "ทุกครั้งที่ยืนยันการชำระ จะเพิ่มอีกหนึ่งเดือนบนเครื่องเดิม หากชำระไม่สำเร็จจะแจ้งทาง SMS และสิทธิ์เข้าใช้จะสิ้นสุดเมื่อครบเวลาที่ชำระไว้"]],
+    ["정기결제는 어떻게 해지하나요?",["정기결제는 어떻게 해지하나요?", "如何取消定期付款？", "How do I cancel monthly payment?", "定期払いはどうやって解約しますか？", "Làm sao để hủy thanh toán hằng tháng?", "Bagaimana cara membatalkan pembayaran bulanan?", "ยกเลิกการชำระรายเดือนอย่างไร"]],
+    ["콘솔에 로그인해 고객 센터의 ‘정기결제 해지’를 누르면 다음 결제부터 청구하지 않습니다. 이미 결제한 기간은 끝까지 쓸 수 있습니다.",["콘솔에 로그인해 고객 센터의 ‘정기결제 해지’를 누르면 다음 결제부터 청구하지 않습니다. 이미 결제한 기간은 끝까지 쓸 수 있습니다.", "登录控制台，在客服中心点击“取消定期付款”后，将不再收取后续费用。已付款的期限可使用至到期。", "Log in to the console and press “Cancel monthly payment” in the customer center. You are not charged again and keep the time you have paid for.", "コンソールにログインし、カスタマーセンターの「定期払いを解約」を押すと、次回から請求されません。支払い済みの期間は最後まで使えます。", "Đăng nhập bảng điều khiển và nhấn “Hủy thanh toán hằng tháng” trong trung tâm khách hàng. Bạn không bị tính phí nữa và vẫn dùng hết thời gian đã trả.", "Masuk ke konsol dan tekan “Batalkan pembayaran bulanan” di pusat pelanggan. Anda tidak ditagih lagi dan waktu yang sudah dibayar tetap berlaku.", "เข้าสู่ระบบคอนโซลแล้วกด “ยกเลิกการชำระรายเดือน” ในศูนย์ลูกค้า จะไม่มีการเรียกเก็บครั้งถัดไป และใช้ได้จนครบช่วงเวลาที่ชำระแล้ว"]],
+    ["요금이 바뀌면 이미 결제한 주문은 어떻게 되나요?",["요금이 바뀌면 이미 결제한 주문은 어떻게 되나요?", "价格变动后，已付款的订单会怎样？", "What happens to orders I already paid for if prices change?", "料金が変わったら、支払い済みの注文はどうなりますか？", "Nếu giá thay đổi, đơn đã trả thì sao?", "Jika harga berubah, bagaimana pesanan yang sudah dibayar?", "หากราคาเปลี่ยน คำสั่งซื้อที่ชำระแล้วจะเป็นอย่างไร"]],
+    ["이미 결제한 주문과 이용 기간은 그대로입니다. 새 요금은 새로 주문하거나 연장할 때부터 적용됩니다.",["이미 결제한 주문과 이용 기간은 그대로입니다. 새 요금은 새로 주문하거나 연장할 때부터 적용됩니다.", "已付款的订单和使用期限保持不变。新价格自新下单或续期时起适用。", "Orders and time you have already paid for stay as they are. New prices apply from your next order or extension.", "支払い済みの注文と利用期間はそのままです。新料金は新しい注文または延長から適用されます。", "Đơn và thời hạn đã trả giữ nguyên. Giá mới áp dụng từ lần đặt mới hoặc gia hạn tiếp theo.", "Pesanan dan masa yang sudah dibayar tidak berubah. Harga baru berlaku mulai pesanan atau perpanjangan berikutnya.", "คำสั่งซื้อและระยะเวลาที่ชำระแล้วคงเดิม ราคาใหม่ใช้กับการสั่งซื้อหรือต่ออายุครั้งถัดไป"]]
+  ]);
+  const NUMBER=/\d[\d,]*/g;
+  function priceWords(text,lang){
+    const numbers=text.match(NUMBER)||[], row=priceText.get(text)||priceText.get(text.replace(NUMBER,'#'));
+    return row ? row[codes.indexOf(lang)].replace(/#/g,()=>numbers.shift()) : null;
+  }
   const longKeys=[...extra.keys(),...catalog.keys()].filter(k=>k.length>20).sort((a,b)=>b.length-a.length);
   function translate(text,lang){
     const original=clean(text);
+    const words=priceWords(original,lang);
+    if(words!==null)return words;
     const col=lang==='en'?0:1;
     if(isFull(lang) && extra.has(original))return extra.get(original)[col];
     const exact=catalog.get(original)?.[codes.indexOf(lang)];

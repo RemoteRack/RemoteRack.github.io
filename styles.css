@@ -555,3 +555,40 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;background:var(--bg)
 .how-note{margin-top:14px;font-size:13.5px;color:var(--txt2)}
 .plan a.btn{text-align:center;justify-content:center}
 .logo-text{white-space:nowrap}
+
+/* ── 결제 방식 선택 · 비교 ─────────────────────────────────────────── */
+.pay-pick{display:flex;gap:16px;align-items:stretch;margin:0 0 30px;flex-wrap:wrap}
+.pay-ways{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;flex:1 1 560px}
+.pay-way{position:relative;display:flex;cursor:pointer}
+.pay-way input{position:absolute;opacity:0;pointer-events:none}
+.pay-way>span{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:center;padding:11px 6px;border:1px solid var(--line);border-radius:12px;background:var(--card);word-break:keep-all}
+.pay-way b{font-size:13.6px;color:var(--txt)}
+.pay-way small{font-size:11.5px;color:var(--txt3)}
+.pay-way input:checked+span{border-color:var(--mint);background:rgba(63,224,173,.1)}
+.pay-way input:checked+span b{color:var(--mint)}
+.pay-way input:focus-visible+span{outline:2px solid var(--mint);outline-offset:2px}
+.pay-count{display:flex;align-items:center;gap:10px;font-size:13.4px;color:var(--txt2)}
+.pay-count select{font:inherit;color:var(--txt);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+.plan-sub{font-size:12px;font-weight:800;color:var(--mint);margin-bottom:10px}
+.plan a[aria-disabled="true"]{cursor:not-allowed;opacity:.6}
+.plan-common{margin-top:16px;padding:20px 24px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.plan-common h3{font-size:14.5px;margin-bottom:12px}
+.plan-common ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px}
+.plan-common li{font-size:13.4px;color:var(--txt2)}
+.plan-common li::before{content:'✓';color:var(--mint);font-weight:800;margin-right:7px}
+.price-compare{margin-top:16px}
+.price-compare td b{color:var(--txt);font-variant-numeric:tabular-nums}
+.price-compare .compare-table tbody td{color:var(--txt3)}
+.price-compare .th-sub{display:block;margin-top:2px;font-size:11.5px;color:var(--txt3)}
+.pay-explain{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.pay-explain>div{padding:20px 24px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.pay-explain h4{font-size:14.5px;margin-bottom:8px}
+.pay-explain p{font-size:13.4px;color:var(--txt2);line-height:1.7}
+.pay-soon{color:#e8b44c!important}
+.faq .a p+p{margin-top:8px}
+@media (max-width:700px){
+  .pay-ways{grid-template-columns:repeat(2,minmax(0,1fr));flex-basis:100%}
+  .pay-way:last-child:nth-child(odd){grid-column:1/-1}
+  .pay-count{width:100%}.pay-count select{flex:1}
+  .pay-explain{grid-template-columns:1fr}
+}
