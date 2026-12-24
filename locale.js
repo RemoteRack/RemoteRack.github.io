@@ -1924,6 +1924,40 @@
     [/^SLOTS (\d+)$/, ([n])=>['SLOTS '+n,'名额 '+n]],
   ];
   numberRules.unshift([/^1\. 주문번호를 복사합니다\. 2\. 카톡·문자로 안내받으신 방법에 따라 ([\d,]+)원을 결제합니다\. 3\. 결제 확인 및 기기 배정 후 접속 안내를 받습니다\. 4\. 내 기기 접속에서 본인 계정으로 로그인합니다\.$/, ([n])=>['1. Copy your order number. 2. Pay '+n+' KRW following the instructions. 3. Receive access instructions after payment and device assignment. 4. Sign in to My Devices.','1. 复制订单编号。2. 按指引支付 '+n+' 韩元。3. 确认付款及分配设备后收到访问指引。4. 登录我的设备。']]);
+  // Signup in the console (2026-12-24).
+  catalog.set("회원가입하기",["회원가입하기", "立即注册", "Sign up", "会員登録", "Đăng ký tài khoản", "Daftar", "สมัครสมาชิก"]);
+  catalog.set("로그인",["로그인", "登录", "Log in", "ログイン", "Đăng nhập", "Masuk", "เข้าสู่ระบบ"]);
+  catalog.set("가입하고 시작하기",["가입하고 시작하기", "注册并开始", "Sign up to start", "登録して始める", "Đăng ký để bắt đầu", "Daftar dan mulai", "สมัครและเริ่มใช้งาน"]);
+  catalog.set("무료로 1시간 써 보기",["무료로 1시간 써 보기", "免费体验 1 小时", "Try free for 1 hour", "1時間無料で試す", "Dùng thử miễn phí 1 giờ", "Coba gratis 1 jam", "ทดลองใช้ฟรี 1 ชั่วโมง"]);
+  catalog.set("회원가입",["회원가입", "注册", "Sign up", "会員登録", "Đăng ký", "Daftar", "สมัครสมาชิก"]);
+  catalog.set("1시간 무료체험",["1시간 무료체험", "1 小时免费体验", "1-hour free trial", "1時間無料お試し", "Dùng thử miễn phí 1 giờ", "Uji coba gratis 1 jam", "ทดลองใช้ฟรี 1 ชั่วโมง"]);
+  catalog.set("결제하고 이용",["결제하고 이용", "付款并使用", "Pay and use", "支払いと利用", "Thanh toán và sử dụng", "Bayar dan gunakan", "ชำระเงินและใช้งาน"]);
+  extra.set("가입하면 1시간 무료체험 · 자동 결제 없음",["1-hour free trial when you sign up · No automatic payments", "注册即可免费体验 1 小时 · 无自动扣款"]);
+  extra.set("아이디를 정하고 휴대폰 번호만 인증하면 됩니다.",["Choose an ID and verify your mobile number.", "设置账号并验证手机号码即可。"]);
+  extra.set("로그인하고 버튼을 누르면 바로 시작합니다.",["Log in and press the button to start at once.", "登录后点击按钮即可开始。"]);
+  extra.set("카드·간편결제를 마치면 기기를 준비해 드립니다.",["Pay by card or easy pay and we prepare your phone.", "使用银行卡或快捷支付后，我们会为您准备设备。"]);
+  extra.set("1대부터, 직접 시작",["Start on your own, from one phone", "一台起，自助开始"]);
+  extra.set("상담 없이 한 대부터 시작합니다. 가입하고 요금제를 골라 결제하면 됩니다. 여러 대가 필요하시면 카톡으로 견적을 드립니다.",["Start with one phone, no consultation needed. Sign up, choose a plan and pay. For several phones, ask us for a quote on KakaoTalk.", "无需咨询，一台起租。注册、选择套餐并付款即可。如需多台，请通过 KakaoTalk 询价。"]);
+  extra.set("별도 프로그램 설치 없이 PC나 스마트폰 브라우저에서 로그인해 내 기기를 이용합니다.",["Log in from a PC or phone browser and use your phone. No extra program to install.", "无需安装程序，在电脑或手机浏览器登录即可使用您的设备。"]);
+  extra.set("정식 결제 전에 같은 접속 방식으로 짧게 써보실 수 있습니다. 가입하고 로그인한 뒤 버튼을 누르면 바로 시작합니다.",["Try the same connection briefly before you pay. Sign up, log in and press the button to start.", "付款前可以用相同方式短暂体验。注册并登录后点击按钮即可开始。"]);
+  extra.set("가입 후 바로 시작",["Starts right after signup", "注册后立即开始"]);
+  extra.set("빈 기기가 있으면 바로 시작합니다. 버튼을 누른 때부터 1시간이 갑니다.",["Starts at once if a phone is free. The hour begins when you press the button.", "有空闲设备即可开始。从点击按钮起计时 1 小时。"]);
+  extra.set("가입부터 이용까지, 네 단계.",["From signup to use in four steps.", "从注册到使用，只需四步。"]);
+  extra.set("아이디와 비밀번호를 정하고 휴대폰 번호를 인증합니다.",["Choose an ID and password and verify your mobile number.", "设置账号和密码并验证手机号码。"]);
+  extra.set("로그인한 뒤 ‘1시간 무료체험하기’를 누르면 빈 기기로 바로 시작합니다.",["Log in and press the 1-hour free trial button to start on a free phone.", "登录后点击“1 小时免费体验”，即可使用空闲设备开始。"]);
+  extra.set("요금제 선택과 결제",["Choose a plan and pay", "选择套餐并付款"]);
+  extra.set("마음에 들면 콘솔의 ‘주문하기’에서 요금제와 기간을 고르고 카드·간편결제로 결제합니다.",["If you like it, choose a plan and period under Order in the console and pay by card or easy pay.", "满意的话，在控制台的“下单”中选择套餐和期限，并用银行卡或快捷支付付款。"]);
+  extra.set("내 기기 이용",["Use your phone", "使用我的设备"]);
+  extra.set("결제가 확인되면 기기를 준비합니다. 준비가 끝난 때부터 이용 시간이 갑니다.",["We prepare your phone once payment is confirmed. Your time starts when it is ready.", "确认付款后我们会准备设备，准备完成后开始计时。"]);
+  extra.set("이미 이용 중이신가요? 기간 연장도 로그인한 뒤 콘솔에서 하실 수 있습니다.",["Already a customer? Log in to extend your rental in the console.", "已经在使用？登录控制台即可续期。"]);
+  extra.set("가입하고 로그인한 뒤 콘솔의 ‘주문하기’에서 요금제와 기간을 고르고 카드·간편결제로 결제합니다. 결제가 확인되면 기기를 준비하고, 준비가 끝난 때부터 이용 시간이 갑니다. 사업자 고객의 세금계산서 발행 등은 별도로 안내드립니다.",["Sign up, log in, choose a plan and period under Order in the console, and pay by card or easy pay. We prepare your phone once payment is confirmed, and your time starts when it is ready. Tax invoices for business customers are handled separately.", "注册并登录后，在控制台的“下单”中选择套餐和期限，并用银行卡或快捷支付付款。确认付款后准备设备，准备完成后开始计时。企业客户的税务发票另行说明。"]);
+  extra.set("체험은 어떻게 시작하나요?",["How do I start a trial?", "如何开始体验？"]);
+  extra.set("가입하고 로그인하면 ‘1시간 무료체험하기’ 버튼이 보입니다. 누르면 빈 기기로 바로 시작하고, 그때부터 1시간이 갑니다. 처음 한 번만 쓸 수 있으며, 빈 기기가 없으면 잠시 뒤 다시 시도해 주세요. 끝나면 기기에 저장한 내용은 지워집니다.",["Sign up and log in to see the 1-hour free trial button. Press it to start on a free phone; the hour begins then. It can be used once. If no phone is free, please try again later. Anything saved on the phone is erased afterwards.", "注册并登录后会看到“1 小时免费体验”按钮。点击后立即使用空闲设备，并开始计时 1 小时。仅限首次使用；如无空闲设备，请稍后再试。结束后设备中的内容会被清除。"]);
+  extra.set("여러 대가 필요하면요?",["What if I need several phones?", "需要多台怎么办？"]);
+  extra.set("카톡 채널로 대수와 사용 목적을 알려주시면 묶음 견적과 배정 순서를 안내드립니다.",["Tell us the number of phones and purpose on KakaoTalk for a bundle quote.", "请通过 KakaoTalk 告知台数和用途，我们会提供批量报价和分配顺序。"]);
+  extra.set("네. 만료 전에 콘솔의 ‘주문하기’에서 쓰던 기기의 연장을 골라 결제해 주세요. 연장이 확인되면 기존 기기의 이용기간이 이어집니다. 연장하지 않으면 만료 후 기기가 반납·초기화되므로 필요한 자료는 미리 백업해 주세요. 자동 결제는 없습니다.",["Yes. Before it ends, choose the extension for your phone under Order in the console and pay. Your period on the same phone continues. Without an extension the phone is returned and erased, so back up what you need. There are no automatic payments.", "可以。到期前在控制台的“下单”中选择原设备续期并付款，确认后使用期限将延续。若不续期，到期后设备会被收回并重置，请提前备份。不会自动扣款。"]);
+  extra.set("여러 대가 필요하시면 카톡 채널로 문의해 주세요 — 묶음 견적을 드립니다.",["For several phones, ask us on KakaoTalk for a bundle quote.", "如需多台，请通过 KakaoTalk 咨询批量报价。"]);
+  extra.set("입니다. 내 폰의 배터리·발열 걱정 없이 모바일 게임을 24시간 돌려두고, 앱 테스트와 SNS·커머스 계정 운영에도 그대로 씁니다. 가입하고 바로 써 본 뒤, 한 달 단위로 이용하세요.",[". Keep mobile games running 24 hours without wearing out your own phone, and use it for app testing and social or commerce accounts. Sign up, try it at once, then rent by the month.", "。无需担心自己手机的电池和发热，让手机游戏 24 小时运行，也可用于应用测试和社交、电商账号运营。注册后即可体验，按月使用。"]);
   const longKeys=[...extra.keys(),...catalog.keys()].filter(k=>k.length>20).sort((a,b)=>b.length-a.length);
   function translate(text,lang){
     const original=clean(text);

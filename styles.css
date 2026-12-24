@@ -551,3 +551,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 40px;background:var(--bg)
 /* Keep both header actions usable on compact phones. */
 .nav-cta .console-entry{white-space:nowrap}
 @media(max-width:480px){.nav-in{gap:8px}.nav-cta{gap:5px}.nav-cta .btn-sm{padding:7px 8px;font-size:12px;white-space:nowrap}}
+.how-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.how-note{margin-top:14px;font-size:13.5px;color:var(--txt2)}
+.plan a.btn{text-align:center;justify-content:center}
+.logo-text{white-space:nowrap}
